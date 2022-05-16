@@ -5,7 +5,7 @@
 
 [2. Sequence Switch Puzzle](#2)
 
-[3. Infinite Baddy Respawn](#2)
+[3. Infinite Baddy Respawn](#3)
 
 <a name="1"></a>
 # 1. Obelisk Puzzle
