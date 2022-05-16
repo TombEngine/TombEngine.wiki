@@ -1,4 +1,3 @@
-# LUA Script Tutorials
 # Contents:
 
 [1. Obelisk Puzzle](#1)
