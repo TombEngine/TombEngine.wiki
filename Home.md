@@ -3,4 +3,4 @@
 
 # Welcome to the TombEngine wiki!
 
-Here you will find useful information about TombEngine such as moveable enums or Lua scripting examples! 
+Feel free to look around.
