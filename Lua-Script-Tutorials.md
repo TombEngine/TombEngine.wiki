@@ -1,5 +1,7 @@
 # Contents:
 
+Note: For the Lua API documentation (a complete list of the Lua functions and tables that interact with the engine) please see the `doc` folder packaged in your TombEngine download.
+
 [1. Obelisk Puzzle](#1)
 
 [2. Sequence Switch Puzzle](#2)
