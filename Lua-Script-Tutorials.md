@@ -4,12 +4,14 @@
 
 [2. Sequence Switch Puzzle](#2)
 
-[3. Infinite Baddy Respawn](#3)
+[3. Infinite Enemy Random Respawn](#3)
 
 <a name="1"></a>
 # 1. Obelisk Puzzle
 
 In TR4, Lara can use three turn switches to rotate obelisks to point toward an object she wishes to attain. In TEN, the hardcoded behavior for these objects was removed - instead you can use LUA to create a variation of this puzzle that suits your needs.
+
+Tip: An easy way to get the correct positions or rotations to reference in your script is to load your level with the object in the appropriate spot, then using the print() command. For example `print(object:GetRotation())` will give you the current rotation of `object`.
 
 In this example, we "disable" the pulley by shifting it down so Lara can't use it. It won't be set to its rightful position until Lara gets the obelisks in the correct position.
 The level needs the following objects and LUA names:
@@ -146,11 +148,13 @@ LevelFuncs.OnControlPhase = function(delta)
 end
 ```
 <a name="3"></a>
-# 3. Infinite Baddy Respawn
+# 3. Infinite Enemy Random Respawn
 
-In this example, we demonstrate the use of a callback function that is used for when a baddy is killed. This script creates a new enemy when the previous one is killed, and will keep doing so indefinitely.
+In this example, we demonstrate the use of a callback function that is used for when a baddy is killed. This script creates a new enemy when the previous one is killed, and will keep doing so indefinitely. The new enemy is randomly spawned between three locations, which are represented by camera targets. (We are using camera targets only because they are a simple object that appears invisible during the game.)
 
-For this code to work, the level must have a GOON2 object named baddy_1 present.
+The level needs the following objects and LUA names:
+* A GOON2 enemy: baddy1
+* Three camera targets: camera_target_1, camera_target_2, camera_target_3
 
 ```
 local Util = require("Util")
