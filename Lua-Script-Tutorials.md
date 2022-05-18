@@ -94,6 +94,25 @@ switchAStatus = false
 switchBStatus = false
 switchCStatus = false
 
+--these variables will remember the starting positions of the switches
+positions = {}
+rotations = {}
+roomNumber = 0
+
+--remember those starting positions using the OnStart function
+LevelFuncs.OnStart = function()
+    local switchA = GetMoveableByName("switch_a")
+    local switchB = GetMoveableByName("switch_b")
+    local switchC = GetMoveableByName("switch_c")
+    positions[1] = switchA:GetPosition()
+    positions[2] = switchB:GetPosition()
+    positions[3] = switchC:GetPosition()
+    rotations[1] = switchA:GetRotation()
+    rotations[2] = switchB:GetRotation()
+    rotations[3] = switchC:GetRotation()
+    roomNumber = switchC:GetRoom()
+end
+
 --oncontrolphase executes every frame. check for changes in switch animations here.
 --for the wall switch animations: 0 is pulled up, 1 is pulled down
 LevelFuncs.OnControlPhase = function(delta)
@@ -125,10 +144,9 @@ LevelFuncs.OnControlPhase = function(delta)
         switchA:Destroy()
         switchB:Destroy()
         switchC:Destroy()
-        Moveable.new(ObjID.SWITCH_TYPE1, "switch_a", switchA:GetPosition(), switchA:GetRotation(), switchA:GetRoom(), 0, 0, 0, 0, {0,0,0,0,0,0})
-        Moveable.new(ObjID.SWITCH_TYPE1, "switch_b", switchB:GetPosition(), switchB:GetRotation(), switchB:GetRoom(), 0, 0, 0, 0, {0,0,0,0,0,0})
-        Moveable.new(ObjID.SWITCH_TYPE1, "switch_c", switchC:GetPosition(), switchC:GetRotation(), switchC:GetRoom(), 0, 0, 0, 0, {0,0,0,0,0,0})
-
+        Moveable.new(ObjID.SWITCH_TYPE1, "switch_a", positions[1], rotations[1], roomNumber, 0, 0, 0, 0, {0,0,0,0,0,0})
+        Moveable.new(ObjID.SWITCH_TYPE1, "switch_b", positions[2], rotations[2], roomNumber, 0, 0, 0, 0, {0,0,0,0,0,0})
+        Moveable.new(ObjID.SWITCH_TYPE1, "switch_c", positions[3], rotations[3], roomNumber, 0, 0, 0, 0, {0,0,0,0,0,0})
     else
         --otherwise, see if a switch is pulled down and thus it is ready to be stored in our array
         if switchA:GetAnim() == 1 and switchAStatus == false then
