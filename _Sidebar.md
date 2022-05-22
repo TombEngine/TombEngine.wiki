@@ -3,5 +3,6 @@
 > * [TR4 Obelisk Puzzle Tutorial](https://github.com/MontyTRC89/TombEngine/wiki/Lua-Script-Tutorials#1-obelisk-puzzle)
 > * [Sequence Switch Puzzle Tutorial](https://github.com/MontyTRC89/TombEngine/wiki/Lua-Script-Tutorials#2--sequence-switch-puzzle)
 * Sound and Music
-> [TEN Sound Engine Setup Tutorial](https://github.com/MontyTRC89/TombEngine/wiki/TEN-Sound-Setup)
+> * [https://github.com/MontyTRC89/TombEngine/wiki/Lua-Script-Tutorials#3](Infinite Enemy Random Respawn Tutorial)
+> * [TEN Sound Engine Setup Tutorial](https://github.com/MontyTRC89/TombEngine/wiki/TEN-Sound-Setup)
 * LUA
