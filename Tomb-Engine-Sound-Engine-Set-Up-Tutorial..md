@@ -20,7 +20,7 @@ Assets required for this tutorial:
 
 1. In Windows Explorer: create a folder and call it “Hello TEN”. This will be your new project folder. Within that: create subfolders as shown below.
 
-![image](https://user-images.githubusercontent.com/84292688/169715678-a20a89c3-0957-4df3-8d68-68d844d18024.png)
+![image](https://user-images.githubusercontent.com/84292688/169716200-fce161e2-f88a-45bc-a666-3ec7ff82d0f2.png)
 
 2. Put the following files inside the “Hello TEN / Engine” folder (included in the download):
 
@@ -39,6 +39,7 @@ Assets required for this tutorial:
 ![image](https://user-images.githubusercontent.com/84292688/169715844-1df08b55-c6da-4111-bee3-262904458b90.png)
 
 ## Adding Level Textures and Objects 
+
 
 
 
