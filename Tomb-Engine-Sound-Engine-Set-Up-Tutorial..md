@@ -40,6 +40,8 @@ Assets required for this tutorial:
 
 ## Adding Level Textures and Objects 
 
+Next, copy your level textures in to the `Hello TEN\Level Assets\Level 1\Maps\Level Textures` folder and put the WAD2 file for this tutorial in the `Hello TEN\Level Assets\Level 1\Graphics` folder. The default Tomb Engine WAD2 can be found in the TE installation folder under “Assets / WADS “.
+
 
 
 
