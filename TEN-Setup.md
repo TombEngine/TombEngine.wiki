@@ -1,0 +1,49 @@
+# Tomb Engine Sound Engine Set-Up Tutorial.
+
+In this tutorial I will show you how to:
+* Set up a new project
+* Setup the samples within Tomb Engine for TEN
+* Copy over objects from legacy games that retain their sounds
+* Enable custom footstep sound effects
+* Create a playable level.
+
+## Introduction.
+
+The soundmap for TEN has been completely re-written with all sounds enabled for each of the classic games. The samples have been renamed to something more meaningful and a lot of time has been spent enabling previously hardcoded sounds for the level builder to utilise in their levels. 
+All samples can be downloaded from this link HERE.
+Setup
+Assets required for this tutorial: 
+* Samples folder downloaded
+* TEN XML’s (found in the Tomb Editor folder > Assets > Catalogs > TEN Catalogs).
+* Tomb Editor suite Version 1.5.0 or above.
+* Tomb Engine download.
+
+## Creating a new project.
+
+1. In Windows Explorer: create a folder and call it “Hello TEN”. This will be your new project folder. Within that: create subfolders as shown below.
+
+![image](https://user-images.githubusercontent.com/84292688/169715678-a20a89c3-0957-4df3-8d68-68d844d18024.png)
+
+2. Put the following files inside the “Hello TEN / Engine” folder (included in the download):
+
+![image](https://user-images.githubusercontent.com/84292688/169715738-c5401df6-7efd-40ec-9bff-e16bc5941b9f.png)
+
+3. Now let us get the new script files in place. Put the files shown below in the “Script” folder. These are the default files that are found in the "Scripts" folder in the Tomb Editor installation directory (ie: wherever you installed it)
+
+![image](https://user-images.githubusercontent.com/84292688/169715376-1987f563-a3ab-4fb9-a72a-332124c529d3.png)
+
+4. In Tomb Editor (Abbreviated as TE from now on) go to the top menu bar and select “Editor Settings”. Select the “General” tab and check “Enable Experimental Features” on the pop-up. Then press “Apply” to commit this change. This now enabled TE to use the new features specifically for levels built for the Tomb Engine Level (Abbreviated as TEN from now on).
+ 
+5. Next, go to the top menu bar and select `Level  Settings`. Select the `Game` tab change and change the `Game Version to Target` to `Tomb Engine`. Then press “Apply” to commit this change. This has now made your project set for Tomb Engine and some new controls and options have been enabled that are specifically implemented when using TEN.
+
+6. Next, still on the Game tab, change the file paths so that the editor knows where your runtime and game assets are stored.
+
+![image](https://user-images.githubusercontent.com/84292688/169715844-1df08b55-c6da-4111-bee3-262904458b90.png)
+
+## Adding Level Textures and Objects 
+
+
+
+
+
+
