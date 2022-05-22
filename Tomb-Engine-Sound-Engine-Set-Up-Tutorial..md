@@ -1,5 +1,3 @@
-# Tomb Engine Sound Engine Set-Up Tutorial.
-
 In this tutorial I will show you how to:
 * Set up a new project
 * Setup the samples within Tomb Engine for TEN
