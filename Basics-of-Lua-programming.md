@@ -2,7 +2,7 @@ Hi and welcome to the basics of Lua where this page will teach you about basic p
 
 This page will teach you:
 - [Variables and data types](#1)
-- Mathematical operations and maths library
+- [Mathematical operations and maths library](#1)
 - decision-making
 - Loops
 - Tables (Arrays)
@@ -80,4 +80,101 @@ hence in TombEngine you will have functions and methods which are: `GetMoveableB
 - Functions are another data type which will be required if you want to use volume triggers within Tomb Editor. 
 - Functions are blocks of code which can be reused as many times as you like in the script and in as many volume triggers as you like. More information on functions in "Creating function for Volume triggers" and "Creating functions inside the script" sections.
 
-(to be continued)
+<a name="2"></a>
+# Mathematical Operations and Maths library
+In programming, you can do arithmetic operators to Integers and decimal-point numbers in order to do some calculation. In lua, there are 7 types of Arithmetic.
+Before explaining these Operators, let's define some variables:
+```
+local a = 10 
+local b = 5
+```
+now we can use these 2 variables to perform arithmetic:
+
+1. Addition:
+- You can add variables as long as they have numbers:
+   ```
+   local c = a + b 
+   print(c)
+
+   Output: 15
+   ```
+- Explanation: since we declared and initialised 2 variables already (a = 10 and b = 5) we declared another variable (c) which will add these 2 variables together.
+
+2. Subtraction:
+- You can subtract variables as long as they have numbers:
+   ```
+   local c = a - b 
+   print(c)
+
+   Output: 5
+   ```
+- Explanation: This will subtract 2 variables to give you c = 5
+
+3. Multiplication
+- You can multiply variables as long as they have numbers:
+- note: in programming, in order to do multiplication, you have to put an asterisk `*` not like in normal maths you put "x" 
+   ```
+   local c = a * b 
+   print(c)
+
+   Output: 50
+   ```
+- Explanation This will multiply 2 variables to give you c = 50
+
+4. Division
+- You can divide variables as long as they have numbers:
+- Note: in programming, you need to put `/` to divide.
+   ```
+   local c = a / b 
+   print(c)
+
+   Output: 2
+   ```
+- Explanation: Here we have divided 2 variables to give you c = 2
+
+5. Modulus
+- A modulus (or a modulo) is a special operator which acts like division **but** it will return the **remainder**.
+- A modulus is performed with a `%` sign
+   ```
+   local c = a % b 
+   print(c)
+
+   Output: 0
+   ```
+- Explanation: since 10 divided by 5 is 2 then the remainder is 0 because it doesn't give you a "left over" number and 10 / 5 can be exactly divided which won't give you a fractional/decimal number
+- if you were to put:
+   ```
+   local a = 10
+   local b = 6
+   local c = a % b 
+   print(c)
+
+   Output: 4
+   ```
+- then the remainder is 4 as 10 / 6 cannot be exactly divided and it's a decimal number.
+
+6. Exponent (power operator)
+- Exponent is a operator which will multiply the number by itself
+- An exponent is performed by: `a^b` where a = number and b = number of times to multiply itself by
+   ```
+   local c = a^2 
+   print(c)
+
+   Output: 100
+   ```
+- Explanation: since a = 10 then 10 to the power of 2 is 100
+
+7. Unary (negation)
+- Unary is a special operator which will convert the positive number to a negative
+- Unary is performed by putting `-` to a variable
+   ```
+   local c = -a 
+   print(c)
+
+   Output: -10
+   ```
+explanation: we negated the `a` variable so now it became -10 (think of it as -1*10 or -(10) = -10)
+
+All of these operators come in handy if you want to perform some sort of calculations in-game for example you can perform a tricky calculation to move a static or rotate it or even to check distances precisely and etc.
+
+(To be continued)
