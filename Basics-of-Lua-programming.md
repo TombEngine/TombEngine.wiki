@@ -7,6 +7,7 @@ This page will teach you:
 - Loops
 - Tables (Arrays)
 - Creating functions for Volume triggers
+- Creating functions inside the script
 - Programming readability (Naming Conventions and magic number)
 
 If you would like to learn more in-depth and more complicated stuff about Lua check out here:
@@ -77,6 +78,6 @@ hence in TombEngine you will have functions and methods which are: `GetMoveableB
    )
 7. Functions:
 - Functions are another data type which will be required if you want to use volume triggers within Tomb Editor. 
-- Functions are blocks of code which can be reused as many times as you like and in as many volume triggers as you like. More information on functions in "Creating function for Volume triggers" section.
+- Functions are blocks of code which can be reused as many times as you like and in as many volume triggers as you like. More information on functions in "Creating function for Volume triggers" and "Creating functions inside the script" sections.
 
 (to be continued)
