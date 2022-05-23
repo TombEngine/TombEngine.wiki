@@ -34,7 +34,7 @@ In the above example the variable `name` exists only in the while loop (while lo
 
 The `i` variable on the other hand is a global variable which can be used anywhere in the script, they can be declared by variable name and initialise it with a data that you want to store, so in the above example, **`i`will have a value of 10**. 
 
-In Lua, there are 4 types of data that you may need to use during scripting:
+In Lua, there are 7 types of data that you may need to use during scripting:
 1. Strings:
 - Strings are: characters, words, phrases or sentences which you can store, this is particularly useful if you want to have a dialogue and you want to store text dialogue in a variable.
 - to declare a string you can either put double quotes **""** or single quotes **''**
@@ -58,4 +58,20 @@ isLaraKilled = false
 if isLaraKilled = true
    print("What have you done!!!???")
 ```
-
+5. Tables:
+- Tables are essentially an array, and an array is a list of values. Tables are quite complex and may not be needed but still worth an explanation (more detailed explanation later)
+6. Userdata:
+- Userdata is a very essential data type and will be very common during TombEngine lua scripting. Userdata are **anything that is not built-in lua type**
+hence in TombEngine you will have functions and methods which are: `GetMoveableByName` or `Color.new` (explanation on these are in the Docs)
+ - Userdata can be used like this:
+   `local raptor = TEN.Objects.GetMoveableByName("raptor1")` or `Color.new(255, 255, 255)`
+   (pssst, you don't have to write `TEN.Objects.` if you write this in your lua file: 
+    ```
+    local Util = require("Util")
+    Util.ShortenTENCalls()
+    ```
+   Util variable will store another lua file which is "Util.lua" (that file must be present in you script folder!!!!!) which will then call the 
+   `ShortenTENcalls()` function so you can save your fingers and don't have to type `TEN.Objects.` :)
+   )
+7. Functions
+Functions are another data type which will be required if you want to use volume triggers within Tomb Editor. Functions are blocks of code which can be reused as many times as you like and in as many volume triggers as you like. More information on functions in "Creating function for Volume triggers" section.
