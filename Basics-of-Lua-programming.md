@@ -57,6 +57,7 @@ In Lua, there are 7 types of data that you may need to use during scripting:
 isLaraKilled = false
 if isLaraKilled = true
    print("What have you done!!!???")
+end if
 ```
 5. Tables:
 - Tables are essentially an array, and an array is a list of values. Tables are quite complex and may not be needed but still worth an explanation (more detailed explanation later)
