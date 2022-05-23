@@ -1,7 +1,7 @@
 Hi and welcome to the basics of Lua where this page will teach you about basic programming theory in Lua straight on point so you can start making Lua scripts for TombEngine.
 
 This page will teach you:
-- Variables and data types
+- [Variables and data types](#1)
 - Mathematical operations and maths library
 - decision-making
 - Loops
@@ -18,7 +18,7 @@ https://github.com/MontyTRC89/TombEngine/wiki/Lua-Script-Tutorials
 so let's start :)
 
 <a name="1"></a>
-# 1. Variables and data types
+# Variables and data types
 Variables are essential in programming, they act like containers which store some data that you have specified, variables can also be reused for different scenarios.
 
 In Lua, you can define a `Local` and a `global` variable. Local variables will exist only in that block where you defined it and initialised for example:
