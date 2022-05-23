@@ -162,7 +162,7 @@ now we can use these 2 variables to perform arithmetic:
 
       Output: 100
       ```
-   - Explanation: since a = 10 then 10 to the power of 2 is 100 (because 10 x 10 = 10)
+   - Explanation: since a = 10 then 10 to the power of 2 is 100 (because 10 x 10 = 100)
 
 7. Unary (negation)
 - Unary is a special operator which will convert the positive number to a negative
