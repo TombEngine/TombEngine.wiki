@@ -16,4 +16,5 @@ https://github.com/MontyTRC89/TombEngine/wiki/Lua-Script-Tutorials
 
 so let's start :)
 
-(To be continued)
+<a name="1"></a>
+# 1. Variables and data types(#1)
