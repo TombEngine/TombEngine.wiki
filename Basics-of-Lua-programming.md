@@ -5,7 +5,7 @@ This page will teach you:
 - Mathematical operations and maths library
 - decision-making
 - Loops
-- Tables (arrays)
+- Tables (Arrays)
 - Creating functions for Volume triggers
 - Programming readability (Naming Conventions and magic number)
 
