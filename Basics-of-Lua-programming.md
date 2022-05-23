@@ -46,7 +46,7 @@ In Lua, there are 7 types of data that you may need to use during scripting:
   - `local health = 100`
   - `local negativeNumber = -6`
 3. Floating-point number (decimals):
-- Floating-point numbers are decimal point numbers, which also can be positive and negative. Same as integers, they can be used for many scenarios. 
+- Floating-point numbers are **decimal point numbers**, which also can be positive and negative. Same as integers, they can be used for many scenarios. 
 - To declare a floating-point number, do the same as declaring and initialising with a integer:
   - `local Rotationx = 23.9`
   - `local negativeRotationy = -55.5`
