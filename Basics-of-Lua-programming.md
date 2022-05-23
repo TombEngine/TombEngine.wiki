@@ -73,7 +73,7 @@ hence in TombEngine you will have functions and methods which are: `GetMoveableB
     local Util = require("Util")
     Util.ShortenTENCalls()
     ```
-   Util variable will store another lua file which is "Util.lua" (that file must be present in you script folder!!!!!) which will then call the 
+   `Util` variable will store another lua file which is "Util.lua" and gets its functions (that file must be present in you script folder!!!!!) which will then call the 
    `ShortenTENcalls()` function so you can save your fingers and don't have to type `TEN.Objects.` :)
    )
 7. Functions:
