@@ -4,3 +4,10 @@
 # Welcome to the TombEngine wiki!
 
 Feel free to look around.
+
+
+
+### Credits
+- Stranger1992 (Sound and asset setup tutorials)
+- WolfCheese (Lua setups examples)
+- Kubsy (Lua basics tutorial)
