@@ -177,6 +177,4 @@ now we can use these 2 variables to perform arithmetic:
 
 All of these operators come in handy if you want to perform some sort of calculations in-game for example you can perform a tricky calculation to move a static or rotate it or even to check distances precisely and etc.
 
-hi
-
 (To be continued)
