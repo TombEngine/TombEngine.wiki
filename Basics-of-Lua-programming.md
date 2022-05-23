@@ -2,7 +2,7 @@ Hi and welcome to the basics of Lua where this page will teach you about basic p
 
 This page will teach you:
 - [Variables and data types](#1)
-- [Mathematical operations and maths library](#1)
+- [Mathematical operations and maths library](#2)
 - decision-making
 - Loops
 - Tables (Arrays)
