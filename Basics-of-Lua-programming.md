@@ -173,7 +173,7 @@ now we can use these 2 variables to perform arithmetic:
 
       Output: -10
       ```
-   - explanation: we negated the `a` variable so now it became -10 (think of it as -1*10 or -(10) = -10)
+   - explanation: we negated the `a` variable so now it became -10 (think of it as -1 x 10 or -(10) = -10)
 
 All of these operators come in handy if you want to perform some sort of calculations in-game for example you can perform a tricky calculation to move a static or rotate it or even to check distances precisely and etc.
 
