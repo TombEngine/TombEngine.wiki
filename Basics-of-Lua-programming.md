@@ -65,6 +65,7 @@ if isLaraKilled = true
 hence in TombEngine you will have functions and methods which are: `GetMoveableByName` or `Color.new` (explanation on these are in the Docs)
  - Userdata can be used like this:
    `local raptor = TEN.Objects.GetMoveableByName("raptor1")` or `Color.new(255, 255, 255)`
+
    (pssst, you don't have to write `TEN.Objects.` if you write this in your lua file: 
     ```
     local Util = require("Util")
@@ -74,4 +75,5 @@ hence in TombEngine you will have functions and methods which are: `GetMoveableB
    `ShortenTENcalls()` function so you can save your fingers and don't have to type `TEN.Objects.` :)
    )
 7. Functions
-Functions are another data type which will be required if you want to use volume triggers within Tomb Editor. Functions are blocks of code which can be reused as many times as you like and in as many volume triggers as you like. More information on functions in "Creating function for Volume triggers" section.
+Functions are another data type which will be required if you want to use volume triggers within Tomb Editor. 
+-Functions are blocks of code which can be reused as many times as you like and in as many volume triggers as you like. More information on functions in "Creating function for Volume triggers" section.
