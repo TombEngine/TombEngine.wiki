@@ -28,6 +28,7 @@ while i < 10
   local name = "Tombengine"
   print(name)
   i = i + 1
+end
 ```
 In the above example the variable `name` exists only in the while loop (while loops will be explained later) hence, you cannot use it anywhere else but only inside the while loop, **local variables must have `local` keyword before declaring the variable name**. 
 
