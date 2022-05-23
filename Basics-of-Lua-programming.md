@@ -5,7 +5,7 @@ This page will teach you:
 - Mathematical operations and maths library
 - decision-making
 - Loops
-- Arrays
+- Tables (arrays)
 - Creating functions for Volume triggers
 - Programming readability (Naming Conventions and magic number)
 
@@ -60,7 +60,7 @@ if isLaraKilled = true
 end if
 ```
 5. Tables:
-- Tables are essentially an array, and an array is a list of values. Tables are quite complex and may not be needed but still worth an explanation (more detailed explanation later)
+- Tables are essentially an array, and an array is a list of values. Tables are quite complex and may not be needed but still worth an explanation will be explained in **Tables (Arrays)** section
 6. Userdata:
 - Userdata is a very essential data type and will be very common during TombEngine lua scripting. Userdata are **anything that is not built-in lua type**
 hence in TombEngine you will have functions and methods which are: `GetMoveableByName` or `Color.new` (explanation on these are in the Docs)
