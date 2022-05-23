@@ -30,7 +30,7 @@ while i < 10
 ```
 In the above example the variable `name` exists only in the while loop (while loops will be explained later) hence, you cannot use it anywhere else but only inside the while loop, **local variables must have `local` keyword before declaring the variable name**. 
 
-The `i` variable on the other hand is a global variable which can be used anywhere in the script, they can be declared by variable name and initialise it with a data that you want to store, so in the above example, **i will have a value of 10**. 
+The `i` variable on the other hand is a global variable which can be used anywhere in the script, they can be declared by variable name and initialise it with a data that you want to store, so in the above example, **`i`will have a value of 10**. 
 
 In Lua, there are 4 types of data that you may need to use during scripting:
 1. Strings:
