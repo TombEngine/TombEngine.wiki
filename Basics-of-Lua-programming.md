@@ -78,3 +78,5 @@ hence in TombEngine you will have functions and methods which are: `GetMoveableB
 7. Functions
 Functions are another data type which will be required if you want to use volume triggers within Tomb Editor. 
 -Functions are blocks of code which can be reused as many times as you like and in as many volume triggers as you like. More information on functions in "Creating function for Volume triggers" section.
+
+(to be continued)
