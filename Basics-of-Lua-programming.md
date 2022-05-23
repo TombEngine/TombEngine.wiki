@@ -7,6 +7,7 @@ This page will teach you:
 - Loops
 - Arrays
 - Creating functions for Volume triggers
+- Programming readability (Naming Conventions and magic number)
 
 If you would like to learn more in-depth and more complicated stuff about Lua check out here:
 https://www.lua.org/pil/contents.html
