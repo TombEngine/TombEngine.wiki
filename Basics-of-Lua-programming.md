@@ -6,7 +6,8 @@ Hi and welcome to the basics of Lua where this page will teach you about basic p
 This page will teach you:
 - [Variables and data types](#1)
 - [Mathematical operations and maths library](#2)
-- decision-making
+- [decision-making](#3)
+- relational operators and logical operators
 - Loops
 - Tables (Arrays)
 - Creating functions for Volume triggers
@@ -180,4 +181,77 @@ now we can use these 2 variables to perform arithmetic:
 
 All of these operators come in handy if you want to perform some sort of calculations in-game for example you can perform a tricky calculation to move a static or rotate it or even to check distances precisely and etc.
 
-(To be continued)
+## Lua mathematics library
+
+In Lua, you have a mathematics library which lets you do even more complex mathematics, kind of similar to Scientific, Engineering mathematics. There is a full list of mathematical methods are explained in here: https://www.tutorialspoint.com/lua/lua_math_library.htm
+
+(note: 
+- 1 radian = 57,3 degrees approx, 2π radians = 360 degrees, π radians = 180 degrees and so on...
+- general formula: **to convert radians to degrees: degrees x (π/180)
+and from degrees to radians: Radians × (180/π)** 
+)
+
+Here's a list of some useful math methods you might use:
+- `math.sin(x)` returns the sine of x (it is assumed that x is in radians)
+   - ```math.sin(π) output: 0 (this is because the sine graph cuts the x-axis at π hence 0```
+   - ```math.sin(π/3) output: 1/2 (exact value)```
+   - ```math.sin(29) output: -0.664 (to 3 significant figures)```
+
+- `math.cos(x)` returns the cosine of x (assumed x is in radians)
+   - ```math.cos(π) output: -1 (minimum amplitude of cosine graph at π hence -1)```
+   - ```math.cos(15) output: -0.760 (3 significant figures)```
+
+- `math.random (m, n)` randomises the number given the m and n **where m = minimum value and n - maximum value**
+   - ```math.random(1,7) output: returns a random number which is between 1 and 7```
+
+<a name="3"></a>
+# Decision-making 
+
+In programming, Decision-making implies to making choices and evaluating if one condition is true or false, if either one of them is true then it will take that route however if it is false then it will take an alternative route.
+
+in Lua there are 3 decision making statements:
+- `if` statements
+    - an if statement will check if the condition is true and if it is then it executes the code
+    - ```
+      local a = 2
+      local b = 1
+      local c = a = b 
+
+      if c == 3 then print("c is 3") 
+
+      OR 
+
+      if c == 3 then 
+         print("c is 3")
+      end
+      ```
+     - In the above example, the if statements determines if c = 3 if it is then it prints that c contains 3 value. as you can see, you can make an inline if or a block if statement.
+
+- `elseif` statement 
+   - elseif statement will trigger if the if statement appears to be false, you can add as many elseifs as you like
+   -  ```
+      local a = 2
+      local b = 1
+      local c = a = b 
+
+      if c == 3 then 
+         print("c is 3")
+      elseif c == 4 then
+         print("c is 4")
+      end
+      ```
+- `else` statement 
+   - else statement is used if neither if and elseif statement is true
+   - ```
+      local a = 2
+      local b = 1
+      local c = a = b 
+
+      if c == 3 then 
+         print("c is 3")
+      elseif c == 4 then
+         print("c is 4")
+      else 
+         print("c is neither a 3 or a 4"
+      end
+      ```
