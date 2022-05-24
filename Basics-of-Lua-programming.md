@@ -1,5 +1,5 @@
-#Lua basics 
-By Kubsy
+# Lua basics
+_By Kubsy_
 
 Hi and welcome to the basics of Lua where this page will teach you about basic programming theory in Lua straight on point so you can start making Lua scripts for TombEngine.
 
