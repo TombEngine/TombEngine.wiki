@@ -192,13 +192,16 @@ and from degrees to radians: Radians × (180/π)**
 )
 
 Here's a list of some useful math methods you might use:
+
+- `math.pi` value of pi (π) to be used in math functions
+
 - `math.sin(x)` returns the sine of x (it is assumed that x is in radians)
-   - ```math.sin(π) output: 0 (this is because the sine graph cuts the x-axis at π hence 0```
-   - ```math.sin(π/3) output: 1/2 (exact value)```
+   - ```math.sin(math.pi) output: 0 (this is because the sine graph cuts the x-axis at π hence 0```
+   - ```math.sin(math.pi/3) output: 1/2 (exact value)```
    - ```math.sin(29) output: -0.664 (to 3 significant figures)```
 
 - `math.cos(x)` returns the cosine of x (assumed x is in radians)
-   - ```math.cos(π) output: -1 (minimum amplitude of cosine graph at π hence -1)```
+   - ```math.cos(math.pi) output: -1 (minimum amplitude of cosine graph at π hence -1)```
    - ```math.cos(15) output: -0.760 (3 significant figures)```
 
 - `math.random (m, n)` randomises the number given the m and n **where m = minimum value and n - maximum value**
