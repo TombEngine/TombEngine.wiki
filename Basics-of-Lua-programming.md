@@ -215,7 +215,7 @@ in Lua there are 3 decision making statements:
     - ```
       local a = 2
       local b = 1
-      local c = a = b 
+      local c = a + b 
 
       if c == 3 then print("c is 3") 
 
@@ -231,8 +231,8 @@ in Lua there are 3 decision making statements:
    - elseif statement will trigger if the if statement appears to be false, you can add as many elseifs as you like
    -  ```
       local a = 2
-      local b = 1
-      local c = a = b 
+      local b = 2
+      local c = a + b 
 
       if c == 3 then 
          print("c is 3")
@@ -243,9 +243,9 @@ in Lua there are 3 decision making statements:
 - `else` statement 
    - else statement is used if neither if and elseif statement is true
    - ```
-      local a = 2
+      local a = 1
       local b = 1
-      local c = a = b 
+      local c = a + b 
 
       if c == 3 then 
          print("c is 3")
