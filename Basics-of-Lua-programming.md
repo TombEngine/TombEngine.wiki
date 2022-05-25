@@ -7,7 +7,7 @@ This page will teach you:
 - [Variables and data types](#1)
 - [Mathematical operations and maths library](#2)
 - [decision-making](#3)
-- relational operators and logical operators
+- [relational and logical operators](#4)
 - Loops
 - Tables (Arrays)
 - Creating functions for Volume triggers
@@ -183,7 +183,7 @@ All of these operators come in handy if you want to perform some sort of calcula
 
 ## Lua mathematics library
 
-In Lua, you have a mathematics library which lets you do even more complex mathematics, kind of similar to Scientific, Engineering mathematics. There is a full list of mathematical methods are explained in here: https://www.tutorialspoint.com/lua/lua_math_library.htm
+In Lua, you have a mathematics library which lets you do even more complex mathematics,  similar to Scientific or Engineering mathematics. There is a full list of mathematical methods are explained in here: https://www.tutorialspoint.com/lua/lua_math_library.htm
 
 (note: 
 - 1 radian = 57,3 degrees approx, 2π radians = 360 degrees, π radians = 180 degrees and so on...
@@ -207,6 +207,8 @@ Here's a list of some useful math methods you might use:
 - `math.random (m, n)` randomises the number given the m and n **where m = minimum value and n - maximum value**
    - ```math.random(1,7) output: returns a random number which is between 1 and 7```
 
+- Again, there are many functions in the maths library such as: `math.log(x)` - natural logarithm of x `math.asin(x)` - arc sine of x or `math.atan (x)` the arc tangent of x however these are very difficult to explain and I will leave it to you to do some research about them.
+
 <a name="3"></a>
 # Decision-making 
 
@@ -224,7 +226,8 @@ in Lua there are 3 decision making statements:
 
       OR 
 
-      if c == 3 then 
+      if c == 3
+      then 
          print("c is 3")
       end
       ```
@@ -237,7 +240,8 @@ in Lua there are 3 decision making statements:
       local b = 2
       local c = a + b 
 
-      if c == 3 then 
+      if c == 3 
+      then 
          print("c is 3")
       elseif c == 4 then
          print("c is 4")
@@ -250,7 +254,8 @@ in Lua there are 3 decision making statements:
       local b = 1
       local c = a + b 
 
-      if c == 3 then 
+      if c == 3 
+      then 
          print("c is 3")
       elseif c == 4 then
          print("c is 4")
@@ -258,3 +263,96 @@ in Lua there are 3 decision making statements:
          print("c is neither a 3 or a 4"
       end
       ```
+
+<a name="4"></a>
+# Relational and Logical operators
+
+Relational and Logical operators are the types of operators which checks for comparison for both variables given the operator. They are commonly used within loops and if statements so let's go have a look at them:
+
+### Relational operators
+
+In lua (and in any other programming language) you have 6 relational operators:
+
+1. Equal `==`
+   - The equal sign will check if 2 variables are equal to each other
+   ```
+   local a = 10
+   local b = 10
+
+   if a == b then print("a is equal to b")
+   ```
+
+2. does not equal to `~=`
+   - The does not equal to if the 2 variables don't equal to each other
+   ```
+   local a = 23
+   local b = 9
+
+   if a ~= b
+   then
+      print("a does not equal to b")
+   else
+      print("a is equal to b")
+   end
+   ```
+3. greater than `>`
+   - greater than `>` will check if the left hand side is equal to right hand side.
+   ```
+   local a = 23
+   local b = 9
+
+   if a > b then print("a is greater than b")
+   ```
+
+4. less than `<`
+   - less than `<` is the same as greater than `>` but checks if left hand side is less than the right hand side.
+   ```
+   local a = 23
+   local b = 9
+
+   if b < a then print("b is less than a")
+   ```
+
+5. greater than or equal to `>=`
+   - greater than or equal to `>=` checks if the left hand side is greater or equal to left hand side.
+   ```
+   local a = 23
+   local b = 22
+
+   if a >= b then print("a is either greater than or equal to b")
+   ```
+6. less than or equal to `<=` 
+   - less than or equal to `<=` checks if the left hand side is less or equal to left hand side.
+    ```
+   local a = 23
+   local b = 22
+
+   if b <= a then print("b is either less than or equal to a")
+   ```
+
+### logical operators
+
+Again, in lua (and in any other programming language) you have 3 types of logical operators:
+
+1. `AND` operator
+   - `AND` operator will check if both or more expressions are `true`
+   ```
+   local score = 60
+   local health = 50 
+
+   if score >= 60 AND health >= 50 
+   then
+       print("score and health both are above minimum, well done!")
+   else 
+       print("Both score and health are not in the above minimum, game over!")
+   ```
+2. `OR' operator 
+   - `OR` operator will evaluate if either one of the expressions (if there are 2 or more expressions) is true
+   ```
+   local healthLeft = 25
+   local game_over = false
+   
+   if healthLeft <= 25 OR game_over == true 
+   then 
+      print("Game over!")
+   ```
