@@ -60,7 +60,7 @@ In Lua, there are 7 types of data that you may need to use during scripting:
     - example: 
 ```
 isLaraKilled = false
-if isLaraKilled = true
+if isLaraKilled == true
    print("What have you done!!!???")
 end if
 ```
