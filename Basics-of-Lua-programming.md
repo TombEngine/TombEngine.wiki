@@ -356,3 +356,14 @@ Again, in lua (and in any other programming language) you have 3 types of logica
    then 
       print("Game over!")
    ```
+3. `NOT` operator
+   - `NOT` operator will evaluate if the expression is not true
+    ```
+   local Lara = "hi!"
+   
+   if NOT Lara == "hello"
+   then 
+      print(Lara)
+   end
+   ```
+(to be continued)
