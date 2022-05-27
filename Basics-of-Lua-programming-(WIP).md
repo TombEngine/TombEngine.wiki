@@ -186,11 +186,11 @@ All of these operators come in handy if you want to perform some sort of calcula
 
 In Lua, you have a mathematics library which lets you do even more complex mathematics,  similar to Scientific or Engineering mathematics. There is a full list of mathematical methods are explained in here: https://www.tutorialspoint.com/lua/lua_math_library.htm
 
-(note: 
+note: 
 - 1 radian = 57,3 degrees approx, 2π radians = 360 degrees, π radians = 180 degrees and so on...
 - general formula: **to convert radians to degrees: degrees x (π/180)
 and from degrees to radians: Radians × (180/π)** 
-)
+
 
 Here's a list of some useful math methods you might use:
 
