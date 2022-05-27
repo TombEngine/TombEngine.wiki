@@ -477,4 +477,6 @@ In Lua there are 3 types of loops which may be used:
   ```
 
 - there is a keyword that it may also be useful which is a "break" statement which will terminate the loop.
-   - break statement can be used to break of the loop if the loop has reached half way of executing, for example you set a variable to i = 0 and put am if statement to check if the number has reached 5, then it will execute the break statement to terminate the loop.
+   - break statement can be used to break of the loop if the loop has reached half way of executing, for example you set a variable to i = 0 and put an if statement to check if the number has reached 5, then it will execute the break statement to terminate the loop.
+
+(to be continued)
