@@ -215,7 +215,7 @@ Here's a list of some useful math methods you might use:
 In programming, Decision-making implies to making choices and evaluating if one condition is true or false, if either one of them is true then it will take that route however if it is false then it will take an alternative route.
 
 in Lua there are 3 decision making statements:
-- `if` statements
+- ### `if` statements
     - an if statement will check if the condition is true and if it is then it executes the code
     - ```
       local a = 2
@@ -233,7 +233,7 @@ in Lua there are 3 decision making statements:
       ```
      - In the above example, the if statements determines if c = 3 if it is then it prints that c contains 3 value. as you can see, you can make an inline if or a block if statement.
 
-- `elseif` statement 
+- ### `elseif` statement 
    - elseif statement will trigger if the if statement appears to be false, you can add as many elseifs as you like
    -  ```
       local a = 2
@@ -247,7 +247,7 @@ in Lua there are 3 decision making statements:
          print("c is 4")
       end
       ```
-- `else` statement 
+- ### `else` statement 
    - else statement is used if neither if and elseif statement is true
    - ```
       local a = 1
@@ -373,7 +373,7 @@ Loops are another important programming concept used by all programming language
 
 In Lua there are 4 types of loops which may be used:
 
-1. For loops
+### 1. For loops
 - For loops are types of loops which will loop the statements until something has been reached or something is completed.
 - The syntax for For loops is:
   ```
@@ -401,7 +401,7 @@ In Lua there are 4 types of loops which may be used:
   - Hello World
   ```
 
-2. While loop 
+### 2. While loop 
 - A while loop is another type of loop which will loop endlessly until a **condition is true**. The while loop checks for the condition at the **top** of the block
 - the syntax for a while loop is:
   ```
@@ -443,7 +443,7 @@ In Lua there are 4 types of loops which may be used:
    end
    ```
 
-3. Repeat ... until loop 
+### 3. Repeat ... until loop 
 - Repeat ... until loop is another loop which is similar to a while loop however, the repeat loop will check if the condition is true at the **bottom of the loop**
 - this means that in a while loop if the condition is true initially, then the while loop will not execute. However, if the repeat until loop is true initially, it will still run the statements but then it will stop.
 
@@ -479,7 +479,7 @@ In Lua there are 4 types of loops which may be used:
 - there is a keyword that it may also be useful which is a "break" statement which will terminate the loop.
    - break statement can be used to break of the loop if the loop has reached half way of executing, for example you set a variable to i = 0 and put an if statement to check if the number has reached 5, then it will execute the break statement to terminate the loop.
 
-4. Pairs and Ipairs
+### 4. Pairs and Ipairs
 (continue with this later as I need more research about this)
 
 <a name="6"></a>
