@@ -9,7 +9,7 @@ This page will teach you:
 - [decision-making](#3)
 - [relational and logical operators](#4)
 - [Loops](#5) - finish pair and ipairs section
-- [Tables (Arrays)](#6)
+- [Tables (Arrays)](#6) - provide a simple code example
 - Creating functions for Volume triggers
 - Creating functions inside the script
 - Programming readability (Naming Conventions and magic number)
@@ -37,36 +37,37 @@ end
 ```
 In the above example the variable `name` exists only in the while loop (while loops will be explained later) hence, you cannot use it anywhere else but only inside the while loop, **local variables must have `local` keyword before declaring the variable name**. 
 
-The `i` variable on the other hand is a global variable which can be used anywhere in the script, they can be declared by variable name and initialise it with a data that you want to store, so in the above example, **`i`will have a value of 10**. 
+The `i` variable on the other hand is a global variable which can be used anywhere in the script, they can be declared by variable name and initialise it with a data that you want to store, so in the above example, **`i` will have a value of 10**. 
 
+## Data Types
 In Lua, there are 7 types of data that you may need to use during scripting:
-1. Strings:
+### 1. Strings
 - Strings are: characters, words, phrases or sentences which you can store, this is particularly useful if you want to have a dialogue and you want to store text dialogue in a variable.
 - to declare a string you can either put double quotes **""** or single quotes **''**
   - `local LaraCurious = "Huh, what is this?"`
   - `local WernerAngry = 'Lara, what are you doing!!'`
-2. Integers:
+### 2. Integers
 - Integers are **whole numbers** which can be negative or non-negative (positive) again, useful for certain scenarios such as storing: health or timer, but also very useful to remove magic numbers (more on them later) 
 - To declare a integer, just declare a variable and initialise with a number:
   - `local health = 100`
   - `local negativeNumber = -6`
-3. Floating-point number (decimals):
+### 3. Floating-point number (decimals)
 - Floating-point numbers are **decimal point numbers**, which also can be positive and negative. Same as integers, they can be used for many scenarios. 
 - To declare a floating-point number, do the same as declaring and initialising with a integer:
   - `local Rotationx = 23.9`
   - `local negativeRotationy = -55.5`
-4. Booleans:
+### 4. Booleans
 - Boolean data type can have only 2 values: true or false. They are used to set a variable to be either true or false and use it in a particular scenario.
     - example: 
 ```
 isLaraKilled = false
 if isLaraKilled == true
    print("What have you done!!!???")
-end if
+end
 ```
-5. Tables:
-- Tables are essentially an array, and an array is a list of values. Tables are quite complex and may not be needed but still worth an explanation will be explained in **Tables (Arrays)** section
-6. Userdata:
+### 5. Tables
+- Tables are essentially an array, and an array is a list of values. Tables are quite complex and may not be needed but still worth an explanation will be explained in [Tables (Arrays)](#6) section
+### 6. Userdata
 - Userdata is a very essential data type and will be very common during TombEngine lua scripting. Userdata are **anything that is not built-in lua type**
 hence in TombEngine you will have functions and methods which are: `GetMoveableByName` or `Color.new` (explanation on these are in the Docs)
  - Userdata can be used like this:
@@ -80,7 +81,7 @@ hence in TombEngine you will have functions and methods which are: `GetMoveableB
    `Util` variable will store another lua file which is "Util.lua" and gets its functions (that file must be present in you script folder!!!!!) which will then call the 
    `ShortenTENcalls()` function so you can save your fingers and don't have to type `TEN.Objects.` :)
    )
-7. Functions:
+### 7. Functions
 - Functions are another data type which will be required if you want to use volume triggers within Tomb Editor. 
 - Functions are blocks of code which can be reused as many times as you like in the script and in as many volume triggers as you like. More information on functions in "Creating function for Volume triggers" and "Creating functions inside the script" sections.
 
@@ -94,7 +95,7 @@ local b = 5
 ```
 now we can use these 2 variables to perform arithmetic:
 
-1. Addition:
+### 1. Addition
 - You can add variables as long as they have numbers:
    ```
    local c = a + b 
@@ -104,7 +105,7 @@ now we can use these 2 variables to perform arithmetic:
    ```
 - Explanation: since we declared and initialised 2 variables already (a = 10 and b = 5) we declared another variable (c) which will add these 2 variables together.
 
-2. Subtraction:
+### 2. Subtraction
 - You can subtract variables as long as they have numbers:
    ```
    local c = a - b 
@@ -114,7 +115,7 @@ now we can use these 2 variables to perform arithmetic:
    ```
 - Explanation: This will subtract 2 variables to give you c = 5
 
-3. Multiplication
+### 3. Multiplication
 - You can multiply variables as long as they have numbers:
    - note: in programming, in order to do multiplication, you have to put an asterisk `*` not like in normal maths you put "x" 
       ```
@@ -125,7 +126,7 @@ now we can use these 2 variables to perform arithmetic:
       ```
    - Explanation This will multiply 2 variables to give you c = 50
 
-4. Division
+### 4. Division
 - You can divide variables as long as they have numbers:
    - Note: in programming, you need to put `/` to divide.
       ```
@@ -136,7 +137,7 @@ now we can use these 2 variables to perform arithmetic:
       ```
    - Explanation: Here we have divided 2 variables to give you c = 2
 
-5. Modulus
+### 5. Modulus
 - A modulus (or a modulo) is a special operator which acts like division **but** it will return the **remainder**.
    - A modulus is performed with a `%` sign
       ```
@@ -157,7 +158,7 @@ now we can use these 2 variables to perform arithmetic:
       ```
    - then the remainder is 4 as 10 / 6 cannot be exactly divided and it's a decimal number.
 
-6. Exponent (power operator)
+### 6. Exponent (power operator)
 - Exponent is a operator which will multiply the number by itself
    - An exponent is performed by: `a^b` where a = number and b = number of times to multiply itself by
       ```
@@ -168,7 +169,7 @@ now we can use these 2 variables to perform arithmetic:
       ```
    - Explanation: since a = 10 then 10 to the power of 2 is 100 (because 10 x 10 = 100)
 
-7. Unary (negation)
+### 7. Unary (negation)
 - Unary is a special operator which will convert the positive number to a negative
    - Unary is performed by putting `-` to a variable
       ```
@@ -269,11 +270,11 @@ in Lua there are 3 decision making statements:
 
 Relational and Logical operators are the types of operators which checks for comparison for both variables given the operator. They are commonly used within loops and if statements so let's go have a look at them:
 
-### Relational operators
+## Relational operators
 
 In lua (and in any other programming language) you have 6 relational operators:
 
-1. Equal `==`
+### 1. Equal `==`
    - The equal sign will check if 2 variables are equal to each other
    ```
    local a = 10
@@ -282,7 +283,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    if a == b then print("a is equal to b")
    ```
 
-2. does not equal to `~=`
+### 2. does not equal to `~=`
    - The does not equal to if the 2 variables don't equal to each other
    ```
    local a = 23
@@ -295,7 +296,7 @@ In lua (and in any other programming language) you have 6 relational operators:
       print("a is equal to b")
    end
    ```
-3. greater than `>`
+### 3. greater than `>`
    - greater than `>` will check if the left hand side is equal to right hand side.
    ```
    local a = 23
@@ -304,7 +305,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    if a > b then print("a is greater than b")
    ```
 
-4. less than `<`
+### 4. less than `<`
    - less than `<` is the same as greater than `>` but checks if left hand side is less than the right hand side.
    ```
    local a = 23
@@ -313,7 +314,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    if b < a then print("b is less than a")
    ```
 
-5. greater than or equal to `>=`
+### 5. greater than or equal to `>=`
    - greater than or equal to `>=` checks if the left hand side is greater or equal to left hand side.
    ```
    local a = 23
@@ -321,7 +322,7 @@ In lua (and in any other programming language) you have 6 relational operators:
 
    if a >= b then print("a is either greater than or equal to b")
    ```
-6. less than or equal to `<=` 
+### 6. less than or equal to `<=` 
    - less than or equal to `<=` checks if the left hand side is less or equal to left hand side.
     ```
    local a = 23
@@ -330,11 +331,11 @@ In lua (and in any other programming language) you have 6 relational operators:
    if b <= a then print("b is either less than or equal to a")
    ```
 
-### logical operators
+## logical operators
 
 Again, in lua (and in any other programming language) you have 3 types of logical operators:
 
-1. `AND` operator
+### 1. `AND` operator
    - `AND` operator will check if both or more expressions are `true`
    ```
    local score = 60
@@ -346,7 +347,7 @@ Again, in lua (and in any other programming language) you have 3 types of logica
    else 
        print("Both score and health are not in the above minimum, game over!")
    ```
-2. `OR' operator 
+### 2. `OR' operator 
    - `OR` operator will evaluate if either one of the expressions (if there are 2 or more expressions) is true
    ```
    local healthLeft = 25
@@ -356,7 +357,7 @@ Again, in lua (and in any other programming language) you have 3 types of logica
    then 
       print("Game over!")
    ```
-3. `NOT` operator
+### 3. `NOT` operator
    - `NOT` operator will evaluate if the expression is not true
     ```
    local Lara = "hi!"
@@ -461,7 +462,7 @@ In Lua there are 4 types of loops which may be used:
   repeat
     print(someName)
     i = i + 1
-  until(i = 10) 
+  until(i == 10) 
   
   output:
   - "Von Croy"
@@ -476,7 +477,7 @@ In Lua there are 4 types of loops which may be used:
   - "Von Croy"
   ```
 
-- there is a keyword that it may also be useful which is a "break" statement which will terminate the loop.
+- there is a keyword that it may also be useful which is a `break` statement which will terminate the loop.
    - break statement can be used to break of the loop if the loop has reached half way of executing, for example you set a variable to i = 0 and put an if statement to check if the number has reached 5, then it will execute the break statement to terminate the loop.
 
 ### 4. Pairs and Ipairs
@@ -496,7 +497,7 @@ In Lua there are 4 types of loops which may be used:
 
 - Tables are very useful feature to store multiple enemies in the same table in order to manipulate with them at the same time such as: destroying them, modify their health for each of them etc: 
 
-(do a code example here)
+(do a code example here later)
 
 - There are very essential methods which you can use for table manipulation which can be found here: https://www.tutorialspoint.com/lua/lua_tables.htm however these 2 will be very essential for table manipulation:
      - **table.insert (table, pos, value)**
@@ -505,3 +506,5 @@ In Lua there are 4 types of loops which may be used:
      - **table.remove(table, pos)**
           - This simply removes the value given its position
           - `table.remove(names, 2)` - this removes the value "Zip" from `names`table
+
+(To be continued later)
