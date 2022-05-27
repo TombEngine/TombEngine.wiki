@@ -5,11 +5,12 @@ Hi and welcome to the basics of Lua where this page will teach you about basic p
 
 This page will teach you:
 - [Variables and data types](#1)
-- [Mathematical operations and maths library](#2)
+- [Mathematical operations](#2)
 - [decision-making](#3)
 - [relational and logical operators](#4)
 - [Loops](#5) - finish pair and ipairs section
 - [Tables (Arrays)](#6) - provide a simple code example
+- [Maths Library](#7)
 - Creating functions for Volume triggers
 - Creating functions inside the script
 - Programming readability (Naming Conventions and magic number)
@@ -182,34 +183,6 @@ now we can use these 2 variables to perform arithmetic:
 
 All of these operators come in handy if you want to perform some sort of calculations in-game for example you can perform a tricky calculation to move a static or rotate it or even to check distances precisely and etc.
 
-## Lua mathematics library
-
-In Lua, you have a mathematics library which lets you do even more complex mathematics,  similar to Scientific or Engineering mathematics. There is a full list of mathematical methods are explained in here: https://www.tutorialspoint.com/lua/lua_math_library.htm
-
-note: 
-- 1 radian = 57,3 degrees approx, 2π radians = 360 degrees, π radians = 180 degrees and so on...
-- general formula: **to convert radians to degrees: degrees x (π/180)
-and from degrees to radians: Radians × (180/π)** 
-
-
-Here's a list of some useful math methods you might use:
-
-- `math.pi` value of pi (π) to be used in math functions
-
-- `math.sin(x)` returns the sine of x (it is assumed that x is in radians)
-   - ```math.sin(math.pi) output: 0 (this is because the sine graph cuts the x-axis at π hence 0```
-   - ```math.sin(math.pi/3) output: 1/2 (exact value)```
-   - ```math.sin(29) output: -0.664 (to 3 significant figures)```
-
-- `math.cos(x)` returns the cosine of x (assumed x is in radians)
-   - ```math.cos(math.pi) output: -1 (minimum amplitude of cosine graph at π hence -1)```
-   - ```math.cos(15) output: -0.760 (3 significant figures)```
-
-- `math.random (m, n)` randomises the number given the m and n **where m = minimum value and n - maximum value**
-   - ```math.random(1,7) output: returns a random number which is between 1 and 7```
-
-- Again, there are many functions in the maths library such as: `math.log(x)` - natural logarithm of x `math.asin(x)` - arc sine of x or `math.atan (x)` the arc tangent of x however these are very difficult to explain and I will leave it to you to do some research about them.
-
 <a name="3"></a>
 # Decision-making 
 
@@ -244,7 +217,8 @@ in Lua there are 3 decision making statements:
       if c == 3 
       then 
          print("c is 3")
-      elseif c == 4 then
+      elseif c == 4 
+      then
          print("c is 4")
       end
       ```
@@ -258,7 +232,8 @@ in Lua there are 3 decision making statements:
       if c == 3 
       then 
          print("c is 3")
-      elseif c == 4 then
+      elseif c == 4 
+      then
          print("c is 4")
       else 
          print("c is neither a 3 or a 4"
@@ -324,19 +299,20 @@ In lua (and in any other programming language) you have 6 relational operators:
    ```
 ### 6. less than or equal to `<=` 
    - less than or equal to `<=` checks if the left hand side is less or equal to left hand side.
-    ```
+   ```
    local a = 23
    local b = 22
 
    if b <= a then print("b is either less than or equal to a")
    ```
-
 ## logical operators
 
 Again, in lua (and in any other programming language) you have 3 types of logical operators:
 
 ### 1. `AND` operator
+
    - `AND` operator will check if both or more expressions are `true`
+
    ```
    local score = 60
    local health = 50 
@@ -345,9 +321,11 @@ Again, in lua (and in any other programming language) you have 3 types of logica
    then
        print("score and health both are above minimum, well done!")
    else 
-       print("Both score and health are not in the above minimum, game over!")
+       print("Score or health are not both above the minimum, game over!")
    ```
-### 2. `OR' operator 
+
+### 2. `OR` operator 
+
    - `OR` operator will evaluate if either one of the expressions (if there are 2 or more expressions) is true
    ```
    local healthLeft = 25
@@ -357,16 +335,20 @@ Again, in lua (and in any other programming language) you have 3 types of logica
    then 
       print("Game over!")
    ```
+
 ### 3. `NOT` operator
+
    - `NOT` operator will evaluate if the expression is not true
-    ```
-   local Lara = "hi!"
+
+   ```
+   local isLaraDead = true
    
-   if NOT Lara == "hello"
+   if NOT isLaraDead
    then 
-      print(Lara)
+      print("Lara is still alive")
    end
    ```
+
 <a name="5"></a>
 # Loops
 
@@ -389,21 +371,25 @@ In Lua there are 4 types of loops which may be used:
      - n = increments the loop by n number
 - Example:
   ```
-  for i = 0, 5, 1 
-  do
-     print("Hello World")
-  end
-  
-  output: 
-  - Hello World
-  - Hello World
-  - Hello World
-  - Hello World
-  - Hello World
+   for i = 0, 5, 1 
+   do
+   if i == 5 
+   then
+      print("This is the final step!")
+   else
+      print("We are at step " .. i)
+   end
+
+   output: 
+   - We are at step 1
+   - We are at step 2
+   - We are at step 3
+   - We are at step 4
+   - This is the final step!
   ```
 
 ### 2. While loop 
-- A while loop is another type of loop which will loop endlessly until a **condition is true**. The while loop checks for the condition at the **top** of the block
+- A while loop is another type of loop which will loop endlessly while a **condition is true**. The while loop checks for the condition at the **top** of the block
 - the syntax for a while loop is:
   ```
   while(condition)
@@ -417,7 +403,7 @@ In Lua there are 4 types of loops which may be used:
   local name = "Hi I'm Lara Croft!"
   local i = 10
 
-  While(i ~= 20)
+  while(i ~= 20)
   do
      print(name)
      i = i + 1
@@ -438,7 +424,7 @@ In Lua there are 4 types of loops which may be used:
 
 - With a while loop, you can do an infinite loop but be careful as doing an infinite loop not correctly may perform some unintended behaviour (for example infinitely spawn enemies) and the engine may not handle this and the game will crash.
    ```
-   While(true)
+   while(true)
    do 
      print("Aaaaaaaa")
    end
@@ -493,7 +479,7 @@ In Lua there are 4 types of loops which may be used:
    Output: Zip
    ```
 - in the above example, we have initialised a table (array) with 3 values, they must be enclosed with curly brace **{}**. To get a value from the table, you have to put number in the square brackets with the table name (so in the above example, it is **names[2]**)
-    - Unfortunately, since Lua loves to be unique, the index will **always start at 1**. In any other programming language, the index would start at 0.
+    - In Lua, the index will **always start at 1**. In most of the other popular programming languages, the index would start at 0.
 
 - Tables are very useful feature to store multiple enemies in the same table in order to manipulate with them at the same time such as: destroying them, modify their health for each of them etc: 
 
@@ -507,4 +493,38 @@ In Lua there are 4 types of loops which may be used:
           - This simply removes the value given its position
           - `table.remove(names, 2)` - this removes the value "Zip" from `names`table
 
-(To be continued later)
+<a name="7"></a>
+# Lua Mathematics Library
+
+In Lua, you have a mathematics library which lets you do even more complex mathematics,  similar to Scientific or Engineering mathematics. There is a full list of mathematical methods are explained in here: https://www.tutorialspoint.com/lua/lua_math_library.htm
+
+note: 
+- 1 radian = 57,3 degrees approx, 2π radians = 360 degrees, π radians = 180 degrees and so on...
+- general formula: **to convert radians to degrees: degrees x (π/180)
+and from degrees to radians: Radians × (180/π)** 
+
+Here's a list of some useful math methods you might use:
+
+- `math.pi` value of pi (π) to be used in math functions
+
+- `math.rad(x)` value of x converted to radians given in degrees 
+   -`math.rad(90)` - 1.571 rad (π/2 radians)
+
+- `math.sin(x)` returns the sine of x (x in **radians**)
+   - ```math.sin(math.pi) output: 0 (this is because the sine graph cuts the x-axis at π hence 0```
+   - ```math.sin(math.pi/3) output: 1/2 (exact value)```
+   - ```math.sin(29) output: -0.664 (to 3 significant figures)```
+
+- `math.cos(x)` returns the cosine of x (x in **radians**)
+   - ```math.cos(math.pi) output: -1 (minimum amplitude of cosine graph at π hence -1)```
+   - ```math.cos(15) output: -0.760 (3 significant figures)```
+
+- `math.tan(x)` returns the tan of x (x in **radians**)
+   - ```math.tan(math.pi/2) output: undefined (the tangent graph is undefined at math.pi/2 (90 degrees)```
+   - ```math.tan(math.pi/4) output: 1```
+   - ```math.tan(70) output: 1.22 (3 significant figures)```
+
+- `math.random (m, n)` randomises the number given the m and n **where m = minimum value and n - maximum value**
+   - ```math.random(1,7) output: returns a random number which is between 1 and 7```
+
+- Again, there are many functions in the maths library such as: `math.log(x)` - natural logarithm of x `math.asin(x)` - arc sine of x or `math.atan (x)` the arc tangent of x however these are very difficult to explain and I will leave it to you to do some research about them.
