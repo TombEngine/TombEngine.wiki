@@ -8,7 +8,7 @@ This page will teach you:
 - [Mathematical operations and maths library](#2)
 - [decision-making](#3)
 - [relational and logical operators](#4)
-- Loops
+- [Loops](#5)
 - Tables (Arrays)
 - Creating functions for Volume triggers
 - Creating functions inside the script
@@ -366,4 +366,115 @@ Again, in lua (and in any other programming language) you have 3 types of logica
       print(Lara)
    end
    ```
-(to be continued)
+<a name="5"></a>
+# Loops
+
+Loops are another important programming concept used by all programming languages. Loops execute statements over and over until a certain condition has been reached or it has been set to true. Loops are useful to repeat the same stuff over again for example loop the script until Lara has picked up the artifact or killed an enemy.
+
+In Lua there are 3 types of loops which may be used:
+
+1. For loops
+- For loops are types of loops which will loop the statements until something has been reached or something is completed.
+- The syntax for For loops is:
+  ```
+  for init,max/min value, n
+  do
+  statement(s)
+  end
+  ```
+  - Where:
+     - init = Variable initialisation
+     - max/min value = minimum or maximum value to loop
+     - n = increments the loop by n number
+- Example:
+  ```
+  for i = 0, 5, 1 
+  do
+     print("Hello World")
+  end
+  
+  output: 
+  - Hello World
+  - Hello World
+  - Hello World
+  - Hello World
+  - Hello World
+  ```
+
+2. While loop 
+- A while loop is another type of loop which will loop endlessly until a **condition is true**. The while loop checks for the condition at the **top** of the block
+- the syntax for a while loop is:
+  ```
+  while(condition)
+  do
+  statement(s)
+  end
+  ```
+- Where condition is the condition you specify for the while loop to test if it true or not.
+- Example: 
+  ```
+  local name = "Hi I'm Lara Croft!"
+  local i = 10
+
+  While(i ~= 20)
+  do
+     print(name)
+     i = i + 1
+  end
+  
+  output:
+  - Hi I'm Lara Croft!
+  - Hi I'm Lara Croft!
+  - Hi I'm Lara Croft!
+  - Hi I'm Lara Croft!
+  - Hi I'm Lara Croft!
+  - Hi I'm Lara Croft!
+  - Hi I'm Lara Croft!
+  - Hi I'm Lara Croft!
+  - Hi I'm Lara Croft!
+  - Hi I'm Lara Croft!
+  ```
+
+- With a while loop, you can do an infinite loop but be careful as doing an infinite loop not correctly may perform some unintended behaviour (for example infinitely spawn enemies) and the engine may not handle this and the game will crash.
+   ```
+   While(true)
+   do 
+     print("Aaaaaaaa")
+   end
+   ```
+
+3. Repeat ... until loop 
+- Repeat ... until loop is another loop which is similar to a while loop however, the repeat loop will check if the condition is true at the **bottom of the loop**
+- this means that in a while loop if the condition is true initially, then the while loop will not execute. However, if the repeat until loop is true initially, it will still run the statements but then it will stop.
+
+- the syntax for a repeat until loop is:
+  ```
+  repeat
+  statement(s)
+  until( condition )
+  ```
+
+- Example:
+  ```
+  local someName = "Von Croy"
+  local i = 0
+  repeat
+    print(someName)
+    i = i + 1
+  until(i = 10) 
+  
+  output:
+  - "Von Croy"
+  - "Von Croy"
+  - "Von Croy"
+  - "Von Croy"
+  - "Von Croy"
+  - "Von Croy"
+  - "Von Croy"
+  - "Von Croy"
+  - "Von Croy"
+  - "Von Croy"
+  ```
+
+- there is a keyword that it may also be useful which is a "break" statement which will terminate the loop.
+   - break statement can be used to break of the loop if the loop has reached half way of executing, for example you set a variable to i = 0 and put am if statement to check if the number has reached 5, then it will execute the break statement to terminate the loop.
