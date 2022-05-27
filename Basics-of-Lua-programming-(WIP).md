@@ -8,8 +8,8 @@ This page will teach you:
 - [Mathematical operations and maths library](#2)
 - [decision-making](#3)
 - [relational and logical operators](#4)
-- [Loops](#5)
-- Tables (Arrays)
+- [Loops](#5) - finish pair and ipairs section
+- [Tables (Arrays)](#6)
 - Creating functions for Volume triggers
 - Creating functions inside the script
 - Programming readability (Naming Conventions and magic number)
@@ -371,7 +371,7 @@ Again, in lua (and in any other programming language) you have 3 types of logica
 
 Loops are another important programming concept used by all programming languages. Loops execute statements over and over until a certain condition has been reached or it has been set to true. Loops are useful to repeat the same stuff over again for example loop the script until Lara has picked up the artifact or killed an enemy.
 
-In Lua there are 3 types of loops which may be used:
+In Lua there are 4 types of loops which may be used:
 
 1. For loops
 - For loops are types of loops which will loop the statements until something has been reached or something is completed.
@@ -479,4 +479,29 @@ In Lua there are 3 types of loops which may be used:
 - there is a keyword that it may also be useful which is a "break" statement which will terminate the loop.
    - break statement can be used to break of the loop if the loop has reached half way of executing, for example you set a variable to i = 0 and put an if statement to check if the number has reached 5, then it will execute the break statement to terminate the loop.
 
-(to be continued)
+4. Pairs and Ipairs
+(continue with this later as I need more research about this)
+
+<a name="6"></a>
+# Tables (arrays)
+
+- In Programming, **arrays** are a list of values which contain multiple values with the same data type. In lua, they are called **tables**. An index in an array is the position where the value is in for example:
+   ```
+   local names = {"Lara", "Zip", "Winston"}
+   print(names[2])
+   Output: Zip
+   ```
+- in the above example, we have initialised a table (array) with 3 values, they must be enclosed with curly brace **{}**. To get a value from the table, you have to put number in the square brackets with the table name (so in the above example, it is **names[2]**)
+    - Unfortunately, since Lua loves to be unique, the index will **always start at 1**. In any other programming language, the index would start at 0.
+
+- Tables are very useful feature to store multiple enemies in the same table in order to manipulate with them at the same time such as: destroying them, modify their health for each of them etc: 
+
+(do a code example here)
+
+- There are very essential methods which you can use for table manipulation which can be found here: https://www.tutorialspoint.com/lua/lua_tables.htm however these 2 will be very essential for table manipulation:
+     - **table.insert (table, pos, value)**
+          - this will insert the value given the table name, position value (for example inserting the value at position 7) and the value
+          - `table.insert(name, 4, "Natla")` - this will insert the name "Natla" at position 4 in `names` table
+     - **table.remove(table, pos)**
+          - This simply removes the value given its position
+          - `table.remove(names, 2)` - this removes the value "Zip" from `names`table
