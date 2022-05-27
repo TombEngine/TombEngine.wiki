@@ -502,13 +502,15 @@ note:
 - 1 radian = 57,3 degrees approx, 2π radians = 360 degrees, π radians = 180 degrees and so on...
 - general formula: **to convert radians to degrees: degrees x (π/180)
 and from degrees to radians: Radians × (180/π)** 
+- radians should be rounded to 3 significant figures
+   - 0.364621 radians = 0.365 radians
 
 Here's a list of some useful math methods you might use:
 
 - `math.pi` value of pi (π) to be used in math functions
 
 - `math.rad(x)` value of x converted to radians given in degrees 
-   -`math.rad(90)` - 1.571 rad (π/2 radians)
+   - `math.rad(90)` - 1.571 rad (π/2 radians)
 
 - `math.sin(x)` returns the sine of x (x in **radians**)
    - ```math.sin(math.pi) output: 0 (this is because the sine graph cuts the x-axis at π hence 0```
