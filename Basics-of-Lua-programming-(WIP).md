@@ -531,7 +531,7 @@ Here's a list of some useful math methods you might use:
 
 - Again, there are many functions in the maths library such as: `math.log(x)` - natural logarithm of x `math.asin(x)` - arc sine of x or `math.atan (x)` the arc tangent of x however these are very difficult to explain and I will leave it to you to do some research about them.
 
-<a name="7"></a>
+<a name="8"></a>
 # Creating functions for volume triggers
 
 ![image](https://user-images.githubusercontent.com/80340234/170842318-33dba8e1-19ed-4951-9b20-d7a473285145.png)
