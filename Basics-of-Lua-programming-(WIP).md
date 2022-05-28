@@ -11,7 +11,7 @@ This page will teach you:
 - [Loops](#5) - finish pair and ipairs section
 - [Tables (Arrays)](#6) - provide a simple code example
 - [Maths Library](#7)
-- Creating functions for Volume triggers
+- [Creating functions for Volume triggers](#8)
 - Creating functions inside the script
 - Programming readability (Naming Conventions and magic number)
 
@@ -530,3 +530,19 @@ Here's a list of some useful math methods you might use:
    - ```math.random(1,7) output: returns a random number which is between 1 and 7```
 
 - Again, there are many functions in the maths library such as: `math.log(x)` - natural logarithm of x `math.asin(x)` - arc sine of x or `math.atan (x)` the arc tangent of x however these are very difficult to explain and I will leave it to you to do some research about them.
+
+<a name="7"></a>
+# Creating functions for volume triggers
+
+![image](https://user-images.githubusercontent.com/80340234/170842318-33dba8e1-19ed-4951-9b20-d7a473285145.png)
+
+![image](https://user-images.githubusercontent.com/80340234/170842332-0d162b3f-2bed-426c-9b56-b1f918c64b75.png)
+
+![image](https://user-images.githubusercontent.com/80340234/170842346-9afd1aa3-103d-4dfd-a319-a88883b3af4a.png)
+
+![image](https://user-images.githubusercontent.com/80340234/170842362-3379f06e-5cc5-4a80-989c-890adb633597.png)
+
+![image](https://user-images.githubusercontent.com/80340234/170842387-31c95b11-9fdf-450b-a6a9-97d89b34aa5e.png)
+
+
+
