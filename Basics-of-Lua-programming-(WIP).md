@@ -534,6 +534,10 @@ Here's a list of some useful math methods you might use:
 <a name="8"></a>
 # Creating functions for volume triggers
 
+- In the earlier section (Variables and data types) we have learned that functions are blocks of code which can be used as many times as you like and also in many volume triggers. 
+
+- This section will show you have to create functions for volume triggers 
+
 ![image](https://user-images.githubusercontent.com/80340234/170842318-33dba8e1-19ed-4951-9b20-d7a473285145.png)
 
 ![image](https://user-images.githubusercontent.com/80340234/170842332-0d162b3f-2bed-426c-9b56-b1f918c64b75.png)
