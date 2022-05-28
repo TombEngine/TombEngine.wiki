@@ -536,7 +536,14 @@ Here's a list of some useful math methods you might use:
 
 - In the earlier section (Variables and data types) we have learned that functions are blocks of code which can be used as many times as you like and also in many volume triggers. 
 
-- This section will show you have to create functions for volume triggers 
+- This section will show you have to create functions for volume triggers.
+
+## creating functions
+
+- In order to make functions, we need to make a use of a method called `LevelFuncs` which will allow you to put the function in the volume trigger so make sure to have it or it will not appear! We can then call our function then make it equal to a `function()` and then you can make statements to execute when the function is called:
+     - `LevelFuncs.EnemySpawner = function()` - this will create a function called "EnemySpawner"  
+
+
 
 ![image](https://user-images.githubusercontent.com/80340234/170842318-33dba8e1-19ed-4951-9b20-d7a473285145.png)
 
