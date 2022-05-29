@@ -479,6 +479,7 @@ In Lua there are 4 types of loops which may be used:
 (do a code example here later)
 
 - There are very essential methods which you can use for table manipulation which can be found here: https://www.tutorialspoint.com/lua/lua_tables.htm however these 2 will be very essential for table manipulation:
+
      - **table.insert (table, pos, value)**
           - this will insert the value given the table name, position value (for example inserting the value at position 7) and the value
           - `table.insert(names, 4, "Natla")` - this will insert the name "Natla" at position 4 in `names` table
