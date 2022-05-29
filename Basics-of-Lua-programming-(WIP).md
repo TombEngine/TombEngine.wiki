@@ -29,8 +29,8 @@ Variables are essential in programming, they act like containers which store som
 
 In Lua, you can define a `Local` and a `global` variable. Local variables will exist only in that block where you defined it and initialised for example:
 ```
-i = 10
-while i < 10
+i = 0
+while i < 10 do
   local name = "Tombengine"
   print(name)
   i = i + 1
@@ -67,7 +67,7 @@ if isLaraKilled == true
 end
 ```
 ### 5. Tables
-- Tables are essentially an array, and an array is a list of values. Tables are quite complex and may not be needed but still worth an explanation will be explained in [Tables (Arrays)](#6) section
+- Tables are an array or a hash table (dictionary), and an array is a list of values. Tables are quite complex and may not be needed but still worth an explanation will be explained in [Tables (Arrays)](#6) section
 ### 6. Userdata
 - Userdata is a very essential data type and will be very common during TombEngine lua scripting. Userdata are **anything that is not built-in lua type**
 hence in TombEngine you will have functions and methods which are: `GetMoveableByName` or `Color.new` (explanation on these are in the Docs)
@@ -196,12 +196,11 @@ in Lua there are 3 decision making statements:
       local b = 1
       local c = a + b 
 
-      if c == 3 then print("c is 3") 
+      if c == 3 then print("c is 3") end
 
       OR 
 
-      if c == 3
-      then 
+      if c == 3 then 
          print("c is 3")
       end
       ```
@@ -214,11 +213,9 @@ in Lua there are 3 decision making statements:
       local b = 2
       local c = a + b 
 
-      if c == 3 
-      then 
+      if c == 3 then 
          print("c is 3")
-      elseif c == 4 
-      then
+      elseif c == 4 then
          print("c is 4")
       end
       ```
@@ -229,11 +226,9 @@ in Lua there are 3 decision making statements:
       local b = 1
       local c = a + b 
 
-      if c == 3 
-      then 
+      if c == 3 then 
          print("c is 3")
-      elseif c == 4 
-      then
+      elseif c == 4 then
          print("c is 4")
       else 
          print("c is neither a 3 or a 4"
@@ -255,7 +250,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    local a = 10
    local b = 10
 
-   if a == b then print("a is equal to b")
+   if a == b then print("a is equal to b") end
    ```
 
 ### 2. does not equal to `~=`
@@ -264,8 +259,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    local a = 23
    local b = 9
 
-   if a ~= b
-   then
+   if a ~= b then
       print("a does not equal to b")
    else
       print("a is equal to b")
@@ -277,7 +271,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    local a = 23
    local b = 9
 
-   if a > b then print("a is greater than b")
+   if a > b then print("a is greater than b") end
    ```
 
 ### 4. less than `<`
@@ -286,7 +280,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    local a = 23
    local b = 9
 
-   if b < a then print("b is less than a")
+   if b < a then print("b is less than a") end
    ```
 
 ### 5. greater than or equal to `>=`
@@ -295,7 +289,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    local a = 23
    local b = 22
 
-   if a >= b then print("a is either greater than or equal to b")
+   if a >= b then print("a is either greater than or equal to b") end
    ```
 ### 6. less than or equal to `<=` 
    - less than or equal to `<=` checks if the left hand side is less or equal to left hand side.
@@ -303,7 +297,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    local a = 23
    local b = 22
 
-   if b <= a then print("b is either less than or equal to a")
+   if b <= a then print("b is either less than or equal to a") end
    ```
 ## logical operators
 
@@ -315,13 +309,12 @@ Again, in lua (and in any other programming language) you have 3 types of logica
 
    ```
    local score = 60
-   local health = 50 
+   local health = 40 
 
-   if score >= 60 AND health >= 50 
-   then
+   if score >= 60 and health >= 50 then
        print("score and health both are above minimum, well done!")
    else 
-       print("Score or health are not both above the minimum, game over!")
+       print("Score or health is not above the minimum, game over!")
    ```
 
 ### 2. `OR` operator 
@@ -331,9 +324,11 @@ Again, in lua (and in any other programming language) you have 3 types of logica
    local healthLeft = 25
    local game_over = false
    
-   if healthLeft <= 25 OR game_over == true 
-   then 
+   if healthLeft <= 25 or game_over == true then 
       print("Game over!")
+   else
+      print("Game is not over yet!")
+   end
    ```
 
 ### 3. `NOT` operator
@@ -343,9 +338,10 @@ Again, in lua (and in any other programming language) you have 3 types of logica
    ```
    local isLaraDead = true
    
-   if NOT isLaraDead
-   then 
+   if not isLaraDead then 
       print("Lara is still alive")
+   else 
+      print("She ded!")
    end
    ```
 
@@ -371,14 +367,13 @@ In Lua there are 4 types of loops which may be used:
      - n = increments the loop by n number
 - Example:
   ```
-   for i = 0, 5, 1 
-   do
-   if i == 5 
-   then
-      print("This is the final step!")
-   else
-      print("We are at step " .. i)
-   end
+  for i = 0, 5, 1 do
+    if i == 5 then
+        print("This is the final step!")
+    else
+        print("We are at step " .. i)
+    end
+  end
 
    output: 
    - We are at step 1
@@ -403,8 +398,7 @@ In Lua there are 4 types of loops which may be used:
   local name = "Hi I'm Lara Croft!"
   local i = 10
 
-  while(i ~= 20)
-  do
+  while(i ~= 20) do
      print(name)
      i = i + 1
   end
@@ -424,8 +418,7 @@ In Lua there are 4 types of loops which may be used:
 
 - With a while loop, you can do an infinite loop but be careful as doing an infinite loop not correctly may perform some unintended behaviour (for example infinitely spawn enemies) and the engine may not handle this and the game will crash.
    ```
-   while(true)
-   do 
+   while(true) do 
      print("Aaaaaaaa")
    end
    ```
@@ -480,7 +473,7 @@ In Lua there are 4 types of loops which may be used:
    ```
 - in the above example, we have initialised a table (array) with 3 values, they must be enclosed with curly brace **{}**. To get a value from the table, you have to put number in the square brackets with the table name (so in the above example, it is **names[2]**)
     - In Lua, the index will **always start at 1**. In most of the other popular programming languages, the index would start at 0.
-
+    - to retrieve the length of the table, you can put a # operator in front of the table name `print(#names) -- 3`
 - Tables are very useful feature to store multiple enemies in the same table in order to manipulate with them at the same time such as: destroying them, modify their health for each of them etc: 
 
 (do a code example here later)
@@ -488,7 +481,18 @@ In Lua there are 4 types of loops which may be used:
 - There are very essential methods which you can use for table manipulation which can be found here: https://www.tutorialspoint.com/lua/lua_tables.htm however these 2 will be very essential for table manipulation:
      - **table.insert (table, pos, value)**
           - this will insert the value given the table name, position value (for example inserting the value at position 7) and the value
-          - `table.insert(name, 4, "Natla")` - this will insert the name "Natla" at position 4 in `names` table
+          - `table.insert(names, 4, "Natla")` - this will insert the name "Natla" at position 4 in `names` table
+          - Or for inserting, you can use a `#` operator 
+            ```
+            myTab[#names + 1] = "Larson"
+            print(#names, names[4]) output: Larson
+            ```
+          - Be careful with this operator though as leaving a gap will give you incorrect length of the array:
+            ```
+            local myTab = {"Lara", "Zip", "Winston"}
+            myTab[5] = "Pierre"
+            print(#myTab) output: 3
+            ```
      - **table.remove(table, pos)**
           - This simply removes the value given its position
           - `table.remove(names, 2)` - this removes the value "Zip" from `names`table
