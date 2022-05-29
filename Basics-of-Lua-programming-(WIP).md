@@ -12,7 +12,7 @@ This page will teach you:
 - [Tables (Arrays)](#6) - provide a simple code example
 - [Maths Library](#7)
 - [Creating functions for Volume triggers](#8)
-- Creating functions inside the script
+- [Creating functions inside the script](#9)
 - Programming readability (Naming Conventions and magic number)
 
 If you would like to learn more in-depth and more complicated stuff about Lua check out here:
@@ -546,19 +546,47 @@ Here's a list of some useful math methods you might use:
 ## creating functions
 
 - In order to make functions, we need to make a use of a method called `LevelFuncs` which will allow you to put the function in the volume trigger so make sure to have it or it will not appear! We can then call our function then make it equal to a `function()` and then you can make statements to execute when the function is called:
-     - `LevelFuncs.EnemySpawner = function()` - this will create a function called "EnemySpawner"  
+     - ```
+       LevelFuncs.EnemySpawner = function()
+          -- statements go here (maybe provide my own example)
+       end
+       ``` 
+    - Congrats, you now have an enemyspawner function and now you can insert it to your volume trigger
 
+## Volume triggers and how to use them 
 
+- Volume triggers are a new special trigger in TEN which allow you to put lua functions inside, you have 2 kinds of triggers: **Sphere** and **Cube**
+Both can be resized and moved freely and they are not tied to the floor, this is great!
+
+- To insert a volume trigger, you need to have 2 buttons on your top bar shown:
 
 ![image](https://user-images.githubusercontent.com/80340234/170842318-33dba8e1-19ed-4951-9b20-d7a473285145.png)
+
+- if you do not then you can right click on your toolbar -> customize -> move the sphere and cube triggers to the right hand side of the window and press apply, as shown in the pictures:
 
 ![image](https://user-images.githubusercontent.com/80340234/170842332-0d162b3f-2bed-426c-9b56-b1f918c64b75.png)
 
 ![image](https://user-images.githubusercontent.com/80340234/170842346-9afd1aa3-103d-4dfd-a319-a88883b3af4a.png)
 
-![image](https://user-images.githubusercontent.com/80340234/170842362-3379f06e-5cc5-4a80-989c-890adb633597.png)
+- Great you now can place your volume triggers on the map which will look like this:
 
 ![image](https://user-images.githubusercontent.com/80340234/170842387-31c95b11-9fdf-450b-a6a9-97d89b34aa5e.png)
+
+- If you double click on them, you will have a little window shown:
+
+![image](https://user-images.githubusercontent.com/80340234/170842362-3379f06e-5cc5-4a80-989c-890adb633597.png)
+
+- As you can see, the volume triggers can be activated by anything not just Lara, so you can have these triggers triggered by a enemy, camera, moveable or by even a static! On the right hand side is where you place your function accordingly. You have 3 states:
+    - OnEnter - this will trigger the volume once Lara or other object **enters the volume trigger**
+    - OnInside - Triggers the volume when Lara or other object are **inside the volume trigger and it will trigger per game frame**
+    - OnLeave - Triggers the volume when Lara or other object **leaves the volume trigger**
+
+- So as you can see with volume triggers, you can do a lot of new and exciting stuff! I will be looking forward to what you create with these :)
+
+<a name="9"></a>
+# Creating functions inside the script
+
+## Special TombEngine functions
 
 
 
