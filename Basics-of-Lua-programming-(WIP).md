@@ -543,7 +543,7 @@ Here's a list of some useful math methods you might use:
 
 - This section will show you have to create functions for volume triggers.
 
-## creating functions
+## Creating functions and volume triggers
 
 - In order to make functions, we need to make a use of a method called `LevelFuncs` which will allow you to put the function in the volume trigger so make sure to have it or it will not appear! We can then call our function then make it equal to a `function()` and then you can make statements to execute when the function is called:
      - ```
@@ -583,10 +583,40 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 
 - So as you can see with volume triggers, you can do a lot of new and exciting stuff! I will be looking forward to what you create with these :)
 
+## Special TombEngine fields
+
+- While scripting you will have 5 fields available at your disposal:
+     - OnStart - Calls the function when **the game starts**
+     - OnLoad - Calls the function when **the game is loaded via save**
+     - OnSave - Calls the function when **the game is saved**
+     - OnExit - Calls the function when **the player leaves the game** (includes: finishing a level, exiting to title menu and loading a save in different level)
+     - OnControlPhase - a special field which will call the function per game frame (you can also pass in a delta time as argument, more on that in the next section)
+
+### What is Delta Time and how to use it?
+
+(explain later)
+
 <a name="9"></a>
 # Creating functions inside the script
 
-## Special TombEngine functions
+- You can also create functions (also called as subprograms) while scripting, remember a function is a block of code which can be executed as many times as you like.
 
+- the syntax for creating functions is:
+    ```
+    optional function scope function function name( argument1, argument2, argument3........,argumentn)
+    function_body
+    return parameter_result (separated by comma)
+    end
+    ```
+    - where:
+      - Optional function scope - scope of the function, local or global.
+      - function name - name of your function
+      - arguments - arguments to be passed in to process the value (This is optional - you can leave it blank, it depends what your function will do.)
+      - function body - statements which will be done once the function is called and if any arguments have been passed in
+      - return - returns the value from the process inside the function separated by commas meaning you can return multiple values (optional)
+
+(do a code example here later)
+
+(To be continued)
 
 
