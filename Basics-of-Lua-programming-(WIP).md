@@ -543,7 +543,7 @@ Here's a list of some useful math methods you might use:
 
 - This section will show you have to create functions for volume triggers.
 
-## Creating functions and volume triggers
+## Creating functions
 
 - In order to make functions, we need to make a use of a method called `LevelFuncs` which will allow you to put the function in the volume trigger so make sure to have it or it will not appear! We can then call our function then make it equal to a `function()` and then you can make statements to execute when the function is called:
      - ```
