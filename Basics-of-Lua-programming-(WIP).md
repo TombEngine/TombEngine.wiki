@@ -515,7 +515,7 @@ Here's a list of some useful math methods you might use:
 - `math.pi` value of pi (π) to be used in math functions
 
 - `math.rad(x)` value of x converted to radians given in degrees 
-   - `math.rad(90)` - 1.571 rad (π/2 radians)
+   - `math.rad(90)` - 1.57 rad (π/2 radians)
 
 - `math.sin(x)` returns the sine of x (x in **radians**)
    - ```math.sin(math.pi) output: 0 (this is because the sine graph cuts the x-axis at π hence 0```
