@@ -653,3 +653,5 @@ Both can be resized and moved freely and they are not tied to the floor, this is
     local newRaptor = Moveable.new(ObjID.RAPTOR, "raptor", raptorPosition, raptorRotation, raptorRoomLocation, raptorAnimNumber, raptorFrameNumber, raptorHealth, raptorOcb, raptorAINumber)
     ```
 - Now as you can see this is extremely nice and better, you now eliminated magic numbers and you know what each fields do and make readability and debugging much easier for you and for other. Congrats :) 
+
+(To be continued) 
