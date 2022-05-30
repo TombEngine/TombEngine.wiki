@@ -594,7 +594,7 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 
 ### What is Delta Time and how to use it?
 
-- Imagine you have a 10x10 room and there's a static on the other end of the room and Lara on the another. You decide to create a function which will move the static across the room with a velocity of 2 clicks to the right in OnControlPhase(). Everything goes right and it's all good however what if you have a potato pc and your game decides to lag? Well here's the problem as the static will teleport instead of moving at a constant velocity whereas on another pc - powerful with constant 30 fps, will act normally. This is the problem and you have to solve it and the way to solve it is by using delta time (dt) for your OnControlPhase()
+- Imagine you have a 10x10 room and there's a static on the other end of the room and Lara on the another. You decide to create a function which will move the static across the room with a velocity of 2 clicks to the right in OnControlPhase() **per frame**. Everything goes right and it's all good however what if you have a potato pc and your game decides to lag? Well here's the problem as the static will teleport instead of moving at a constant velocity whereas on another pc - powerful with constant 30 fps, will act normally. This is the problem and you have to solve it and the way to solve it is by using delta time (dt) for your OnControlPhase()
     - Delta time is the time difference between the last frame and the current time (i.e time difference to render the frame)
 
 (provide example here later)  
