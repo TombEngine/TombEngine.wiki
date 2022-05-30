@@ -13,7 +13,7 @@ This page will teach you:
 - [Maths Library](#7)
 - [Creating functions for Volume triggers](#8)
 - [Creating functions inside the script](#9)
-- Programming readability (Naming Conventions and magic number)
+- [Programming readability](#10)
 
 If you would like to learn more in-depth and more complicated stuff about Lua check out here:
 https://www.lua.org/pil/contents.html
@@ -620,6 +620,36 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 
 (do a code example here later)
 
-(To be continued)
+# Programming readability
 
+- Programming can be a fun task sometimes, you write code and bam it works as expected. However, there's one thing you need to consider especially if you want to share the code with others, and that is: readability. You do not want a really messy code in your script, that is neither good for you nor for others when you share because:
+    - 1) Will make debugging difficult
+    - 2) will be difficult to read your own code and understanding it.
 
+- Here are some good techniques to improve readability in your code:
+
+## Magic numbers
+
+- Say you put this command on your script:
+
+    - `Color(245,134,100)`
+
+- What can you notice about this command? Sure you know that you're defining a new colour which will have those rgb values, ok perfect! Now let's take a look at another example. 
+- Say you are creating a new object or an enemy: 
+    - `local newRaptor = Moveable.new(ObjID.RAPTOR, "raptor", Vec3(25674, 34, 12456), Rotation(0,0,0), 100, 0, 0, 10, 0, {0,0,0,0,0,0})`
+- Now this is an extreme problem, because you are now dealing with random numbers which you do not know what they mean, for example: what does - `{0,0,0,0,0,0}` this mean? or a bunch of 0s or a 10? Now you're in a panic mode.
+- These numbers are called **Magic numbers**. Magic numbers is when you have numbers in your code but they do not give you a clear explanation of what they do, meaning they will hold you back because you need to fully understand what they mean and traverse either through code or the docs to find out if necessary and that will be time consuming, and it's a bad practice in general.
+- One way to fix this is to define variables which will help dealing with those pesky magic numbers:
+    ```
+    local raptorPosition = Vec3.new(25674, 34, 12456)
+    local raptorRotation = Rotation.new(0,0,0)
+    local raptorRoomLocation = 100
+    local raptorAnimNumber = 0
+    local raptorFrameNumber = 0
+    local raptorHealth = 10
+    local raptorOcb = 0
+    local raptorAINumber = {0,0,0,0,0,0}
+
+    local newRaptor = Moveable.new(ObjID.RAPTOR, "raptor", raptorPosition, raptorRotation, raptorRoomLocation, raptorAnimNumber, raptorFrameNumber, raptorHealth, raptorOcb, raptorAINumber)
+    ```
+- Now as you can see this is extremely nice and better, you now eliminated magic numbers and you know what each fields do and make readability and debugging much easier for you and for other. Congrats :) 
