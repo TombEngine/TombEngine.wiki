@@ -657,7 +657,7 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 ## Comments 
 - You can also comment your code or comment the code out completely to debug a certain issue, it will be ignored by the compiler (or TEN itself). 
 - To make a single line comment, you should use double dash `--` symbol
-    - `local number = 12` --This will comment the variable
+    - `local number = 12 -- This will comment the variable line`
 - Or if you can multiple lines commented out, you should use `--[[ --]]` symbol
     - ``` 
       --[[
