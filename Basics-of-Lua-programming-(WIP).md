@@ -654,4 +654,17 @@ Both can be resized and moved freely and they are not tied to the floor, this is
     ```
 - Now as you can see this is extremely nice and better, you now eliminated magic numbers and you know what each fields do and make readability and debugging much easier for you and for other. Congrats :) 
 
-(To be continued) 
+## Comments 
+- You can also comment your code or comment the code out completely to debug a certain issue, it will be ignored by the compiler (or TEN itself). 
+- To make a single line comment, you should use double dash `--` symbol
+    - `local number = 12` --This will comment the variable
+- Or if you can multiple lines commented out, you should use `--[[ --]]` symbol
+    - ``` 
+      --[[
+      local hi = "yo"
+      local company = "Copro Dengise"
+      local name = "Del"
+      local holyObject = "Del's calculator"
+      --]]
+      ```
+- As you can see, comments are useful for commenting what is going on in the code and debug easily
