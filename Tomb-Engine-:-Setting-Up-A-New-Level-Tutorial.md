@@ -1,4 +1,5 @@
-In this tutorial, I will show you how to Create a Playable level and this tutorial covers the basics for setting up everything properly for TEN. _Please note that many of these topics can be applied to TRNG projects._
+In this tutorial, I will show you how to Create a Playable level and this tutorial covers the basics for setting up everything properly for TEN. _Please note that many of these topics can be applied to TRNG projects.
+
 Topics covered are:
 * Setting up a new project in Tomb Editor
 * Adding Level Objects and Textures
