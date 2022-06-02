@@ -13,7 +13,7 @@ Topics covered are:
 # Introduction.
 
 The soundmap for TEN has been completely re-written with all sounds enabled for each of the classic games. The samples have been renamed to something more meaningful and a lot of time has been spent enabling previously hardcoded sounds for the level builder to utilise in their levels. 
-All samples can be downloaded from this link HERE.
+All samples can be downloaded from this link [**HERE**](https://drive.google.com/open?id=1TKI_dFSasX_z7E671TGexTc43hyBotAM&authuser=danieljsmith1992%40gmail.com&usp=drive_fs).
 Setup
 Assets required for this tutorial: 
 * Samples folder downloaded
@@ -49,6 +49,15 @@ Assets required for this tutorial:
 
 Next, copy your level textures into the `Hello TEN\Level Assets\Level 1\Maps\Level Textures` folder and put the WAD2 file for this tutorial in the `Hello TEN\Level Assets\Level 1\Graphics` folder. The default Tomb Engine WAD2 can be found in the TE installation folder under `Assets / WADS.` 
 This default WAD2 contains the bare minimum assets needed to build a level for the TEN engine. I **highly recommend** using this as a base and making a new version of the `.WAD2` for our first level. This is covered in the next section.
+
+### Saving Your Project.
+
+Whilst this may not seem like it needs to be said: please remember to SAVE your project in somewhere meaningful. Proper file organisation and file naming will make your life easier. For this tutorial I will show you my methodology behind saving files and will refer to project files in the same way.
+
+In Tomb Editor:
+
+Goto "`File` -> `Save As`" (Shortcut `CTRL`+`SHIFT`+`S`)" and save this blank project as "Level1_Start_Blank" in the "Hello TEN\Level Assets\Level 1\Maps\Project Files" directory. 
+
 
 
 
