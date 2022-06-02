@@ -63,7 +63,7 @@ In the next section, you will need at least 1 room with textures and a LARA obje
 
 # Scripting and Sounds
 
-### Introduction into the new Sound system.
+### Introduction to the new Sound system.
 
 For the TEN, the level samples have undergone a massive overhaul below I will list the changes: 
 
@@ -75,7 +75,9 @@ For the TEN, the level samples have undergone a massive overhaul below I will li
 
 * All previously hardcoded sounds have been unlocked and given control back to the builder to change how they desire. Although some sounds are still called in by the game code: they are available now to change.
 
+### Adding Sounds to Your Level
 
+In this section we are going to add the sounds to the level and then override all of Lara's sounds from TR4 to their TR1 counterparts. 
 
 
 
