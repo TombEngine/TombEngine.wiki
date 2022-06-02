@@ -63,6 +63,8 @@ In the next section, you will need at least 1 room with textures and a LARA obje
 
 # Scripting and Sounds
 
+### Introduction into the new Sound system.
+
 For the TEN, the level samples have undergone a massive overhaul below I will list the changes: 
 
 * Now **ALL** sounds from _Tomb Raider (1996)_, _Tomb Raider II: The Dagger of Xian_, _Tomb Raider III: The Adventures of Lara Croft_ and _Tomb Raider: Chronicles_ have been made available for use straight away! They have been re-organised into a brand new soundmap. 
