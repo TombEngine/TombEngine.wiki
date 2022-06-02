@@ -5,7 +5,7 @@ In this tutorial I will show you how to:
 * Enable custom footstep sound effects
 * Create a playable level.
 
-## Introduction.
+# Introduction.
 
 The soundmap for TEN has been completely re-written with all sounds enabled for each of the classic games. The samples have been renamed to something more meaningful and a lot of time has been spent enabling previously hardcoded sounds for the level builder to utilise in their levels. 
 All samples can be downloaded from this link HERE.
@@ -16,7 +16,7 @@ Assets required for this tutorial:
 * Tomb Editor suite Version 1.5.0 or above.
 * Tomb Engine download.
 
-## Creating a new project.
+# Creating a new project.
 
 1. In Windows Explorer: create a folder and call it “Hello TEN”. This will be your new project folder. Within that: create subfolders as shown below.
 
@@ -40,7 +40,7 @@ Assets required for this tutorial:
 
 # Level Textures and Objects 
 
-## Adding Objects from a `.WAD2` file.
+### Adding Objects from a `.WAD2` file.
 
 Next, copy your level textures in to the `Hello TEN\Level Assets\Level 1\Maps\Level Textures` folder and put the WAD2 file for this tutorial in the `Hello TEN\Level Assets\Level 1\Graphics` folder. The default Tomb Engine WAD2 can be found in the TE installation folder under `Assets / WADS.` 
 This default WAD2 contains the bare minimum assets needed to build a level for the TEN engine. I **highly recommend** using this as a base and making a new version of the `.WAD2` for our first level. This is covered in the next section.
