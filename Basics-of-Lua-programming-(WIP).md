@@ -712,7 +712,7 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 
 <a name="12"></a>
 # Credits
-**_Kubsy - Lua Basics tutorial_**
+- **_Kubsy - Lua Basics tutorial_**
 
 ## Proofreading and error checks
 - **_JoeyQuint_**
