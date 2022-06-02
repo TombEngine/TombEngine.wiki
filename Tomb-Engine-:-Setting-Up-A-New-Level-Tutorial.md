@@ -33,11 +33,11 @@ In the provided download you will see a folder called "HelloTen". This is our pr
 
 3. Next, still on the Game tab, change the file paths so that the editor knows where your runtime and game engine files are kept. Please point the editor to the following paths in the provided project files:
 
-|  Description | Directory To Point To |
-| -------------------------------------  | --------------------- |
-| "Folder In Which Game Components Reside" | ```Hello TEN\Engine``` |
-| "Target Folder and filename for level file | ```Hello TEN\Engine\Data\HelloTen.ten``` |  
-
+|  **Description** | **Local Directory To Navigate To** |
+| :-------------------------------------:  | :---------------------: |
+| _"Folder In Which Game Components Reside"_ | ```Hello TEN\Engine``` |
+| _"Target Folder and filename for level file"_ | ```Hello TEN\Engine\Data\HelloTen.ten``` |  
+| _"Target executable that is started with the "Build and Play button"_ | ```Hello TEN\Engine\TombEngine.exe``` |
 
 # Level Textures and Objects 
 
