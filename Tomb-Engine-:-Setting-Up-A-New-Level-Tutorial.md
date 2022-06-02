@@ -55,7 +55,11 @@ Go to `File` -> `Save As` and save this blank project as `HelloTEN_Start_Blank.P
 
 Tomb Editor has an autosave feature too which you can access from the Tomb Editor menu -> Tools -> Editor Options. Enabling this will autosave your project in the **same** directory you saved the project. 
 
+### Creating a New Level File.
 
+The format for custom Tomb Raider levels has now changed when using the TEN. It is now saved as a `.ten` file. But the process in creating a basic level has not really changed. Tomb Editor will still allow you to create the geometry, texture it and trigger items and objects. But from Version 1.5.0 the functionality inside of Tomb Editor has been changed to allow exciting new additions to the level builder's toolset. 
+
+In the next section, you will need at least 1 room with textures and a LARA object in and the room saved out as a `.ten` file. This is in the next section we are going to add the sounds to the level (using the brand new sound system) and are going to build a script in `Lua` that will tell the game what level to load and how. This is the next step on from the older and abandoned TRNG scripting or Script.txt to define level structures.  
 
 
 
