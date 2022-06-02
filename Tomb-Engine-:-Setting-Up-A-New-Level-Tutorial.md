@@ -1,5 +1,9 @@
-In this tutorial I will show you how to:
-* Set up a new project
+In this tutorial, I will show you how to Create a Playable level and this tutorial covers the basics for setting up everything properly for TEN. _Please note that many of these topics can be applied to TRNG projects._
+Topics covered are:
+* Setting up a new project in Tomb Editor
+* Adding Level Objects and Textures
+* Creating a new Title Sequence and Level Block
+* Scripting a new level block in Lua
 * Setup the samples within Tomb Engine for TEN
 * Copy over objects from legacy games that retain their sounds
 * Enable custom footstep sound effects
@@ -42,7 +46,7 @@ Assets required for this tutorial:
 
 ### Adding Objects from a `.WAD2` file.
 
-Next, copy your level textures in to the `Hello TEN\Level Assets\Level 1\Maps\Level Textures` folder and put the WAD2 file for this tutorial in the `Hello TEN\Level Assets\Level 1\Graphics` folder. The default Tomb Engine WAD2 can be found in the TE installation folder under `Assets / WADS.` 
+Next, copy your level textures into the `Hello TEN\Level Assets\Level 1\Maps\Level Textures` folder and put the WAD2 file for this tutorial in the `Hello TEN\Level Assets\Level 1\Graphics` folder. The default Tomb Engine WAD2 can be found in the TE installation folder under `Assets / WADS.` 
 This default WAD2 contains the bare minimum assets needed to build a level for the TEN engine. I **highly recommend** using this as a base and making a new version of the `.WAD2` for our first level. This is covered in the next section.
 
 
