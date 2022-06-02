@@ -667,4 +667,53 @@ Both can be resized and moved freely and they are not tied to the floor, this is
       local holyObject = "Del's calculator"
       --]]
       ```
-- As you can see, comments are useful for commenting what is going on in the code and debug easily
+- As you can see, comments are useful for commenting what is going on in the code and debug easily.
+
+## Naming Conventions
+
+- Imagine you are reading a persons example script. let's say the example is about moving the static.
+      ```
+      LevelFuncs.!@MOvESTatIC = function()
+          local KiTCHenUTENSils = GetStaticByName(Utensils)
+          local tOTHEriGHTSEctor = 1024
+          KiTCHenUTENSils:SetPosition(Vec3(0,tOTHErIGHTSEctor,0))
+      ```
+    - What can you notice?
+- Unfortunately, the variable naming and function naming is not great - you have lowercase and uppercase characters everywhere and also the special characters at the beginning of the function name. This is not great as this decreases readability a lot especially in a larger scripts and most importantly: retain consistency.
+
+- To combat this, in programming, we have a term called **Naming Conventions**. Naming Conventions are naming rules for variables, functions, classes that you, your friend, your corporation, or anyone has set.
+
+- There are several naming conventions but 3 most popular are:
+
+### PascalCase
+- PascalCase is when the variable or function name has **uppercase** character in every connected word. 
+     - from above example: `LevelFuncs.MoveStatic = function()`
+- I use PascalCase for function naming.
+
+### CamelCase 
+- CamelCase is similar to PascalCase but this time, the starting word character has a **lower-case** character, whilst other words have **upper-case** character.
+     - From above example: `local kitchenUtensils = GetStaticByName(KitchenUtensils)`
+- I use CamelCase for variable naming.
+
+### snake_case
+- snake_case is also a popular name convention. Snake_case refers to names instead of being connecter together, they are separated with an underscore (_) between them.
+     - `LevelFuncs.move_static = function()`
+- I don't use it, but you can use it for functions and variables.
+
+- Naming conventions aren't tied to each thing for example you don't have to stricly use PascalCase for functions just because someone has that aswell. 
+
+
+<a name="10"></a>
+# Conclusion
+- Congrats! You now have reached the end of this tutorial, I hope this tutorial has helped you understand Lua and gain more confidence about scripting in it which TombEngine uses. I am looking forward to your puzzles and interesting effects made by you with Lua :)
+
+<a name="11"></a>
+# Credits
+**_Kubsy - Lua Basics tutorial_**
+
+## Proofreading and error checks
+**_JoeyQuint_**
+**_RemRem_**
+**_SquidShire_**
+**_Sezz_**
+ 
