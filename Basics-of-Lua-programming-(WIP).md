@@ -14,6 +14,8 @@ This page will teach you:
 - [Creating functions for Volume triggers](#8)
 - [Creating functions inside the script](#9)
 - [Programming readability](#10)
+- [Conclusion](#11)
+- [Credits](#12)
 
 If you would like to learn more in-depth and more complicated stuff about Lua check out here:
 https://www.lua.org/pil/contents.html
@@ -620,6 +622,7 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 
 (do a code example here later)
 
+<a name="10"></a>
 # Programming readability
 
 - Programming can be a fun task sometimes, you write code and bam it works as expected. However, there's one thing you need to consider especially if you want to share the code with others, and that is: readability. You do not want a really messy code in your script, that is neither good for you nor for others when you share because:
@@ -703,11 +706,11 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 - Naming conventions aren't tied to each thing for example you don't have to stricly use PascalCase for functions just because someone has that aswell. 
 
 
-<a name="10"></a>
+<a name="11"></a>
 # Conclusion
 - Congrats! You now have reached the end of this tutorial, I hope this tutorial has helped you understand Lua and gain more confidence about scripting in it which TombEngine uses. I am looking forward to your puzzles and interesting effects made by you with Lua :)
 
-<a name="11"></a>
+<a name="12"></a>
 # Credits
 **_Kubsy - Lua Basics tutorial_**
 
