@@ -28,7 +28,7 @@ Assets required for this tutorial:
 
 3. Now let us get the new script files in place. Put the files shown below in the “Script” folder. These are the default files that are found in the "Scripts" folder in the Tomb Editor installation directory (ie: wherever you installed it)
 
-![image](https://user-images.githubusercontent.com/84292688/169715376-1987f563-a3ab-4fb9-a72a-332124c529d3.png)
+![image](https://user-images.githubusercontent.com/84292688/171607462-057e8a6e-094f-41a3-98d7-77312b223c39.png)
 
 4. In Tomb Editor (Abbreviated as TE from now on) go to the top menu bar and select “Editor Settings”. Select the “General” tab and check “Enable Experimental Features” on the pop-up. Then press “Apply” to commit this change. This now enabled TE to use the new features specifically for levels built for the Tomb Engine Level (Abbreviated as TEN from now on).
  
@@ -38,9 +38,15 @@ Assets required for this tutorial:
 
 ![image](https://user-images.githubusercontent.com/84292688/169715844-1df08b55-c6da-4111-bee3-262904458b90.png)
 
-## Adding Level Textures and Objects 
+# Level Textures and Objects 
 
-Next, copy your level textures in to the `Hello TEN\Level Assets\Level 1\Maps\Level Textures` folder and put the WAD2 file for this tutorial in the `Hello TEN\Level Assets\Level 1\Graphics` folder. The default Tomb Engine WAD2 can be found in the TE installation folder under “Assets / WADS “.
+## Adding Objects from a `.WAD2` file.
+
+Next, copy your level textures in to the `Hello TEN\Level Assets\Level 1\Maps\Level Textures` folder and put the WAD2 file for this tutorial in the `Hello TEN\Level Assets\Level 1\Graphics` folder. The default Tomb Engine WAD2 can be found in the TE installation folder under `Assets / WADS.` 
+This default WAD2 contains the bare minimum assets needed to build a level for the TEN engine. I **highly recommend** using this as a base and making a new version of the `.WAD2` for our first level. This is covered in the next section.
+
+
+
 
 
 
