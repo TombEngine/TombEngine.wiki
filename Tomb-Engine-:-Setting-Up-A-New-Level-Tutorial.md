@@ -56,7 +56,7 @@ Whilst this may not seem like it needs to be said: please remember to SAVE your 
 
 In Tomb Editor:
 
-Goto "`File` -> `Save As`" (Shortcut `CTRL`+`SHIFT`+`S`)" and save this blank project as "Level1_Start_Blank" in the "Hello TEN\Level Assets\Level 1\Maps\Project Files" directory. 
+Goto "`File` -> `Save As`" (Shortcut `CTRL`+`SHIFT`+`S`)" and save this blank project as "`Level1_Start_Blank.PRJ2`" in the "Hello TEN\Level Assets\Level 1\Maps\Project Files" directory. 
 
 
 
