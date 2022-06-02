@@ -59,9 +59,19 @@ Tomb Editor has an autosave feature too which you can access from the Tomb Edito
 
 The format for custom Tomb Raider levels has now changed when using the TEN. It is now saved as a `.ten` file. But the process in creating a basic level has not really changed. Tomb Editor will still allow you to create the geometry, texture it and trigger items and objects. But from Version 1.5.0 the functionality inside of Tomb Editor has been changed to allow exciting new additions to the level builder's toolset. 
 
-In the next section, you will need at least 1 room with textures and a LARA object in and the room saved out as a `.ten` file. This is in the next section we are going to add the sounds to the level (using the brand new sound system) and are going to build a script in `Lua` that will tell the game what level to load and how. This is the next step on from the older and abandoned TRNG scripting or Script.txt to define level structures.  
+In the next section, you will need at least 1 room with textures and a LARA object in and the room saved out as a `.ten` file. This is in the next section we are going to add the sounds to the level (using the brand new sound system) and are going to build a script in `Lua` that will tell the game what level to load and how. This is the next step from the older and abandoned TRNG scripting or Script.txt to define level structures.  
 
+# Scripting and Sounds
 
+For the TEN, the level samples have undergone a massive overhaul below I will list the changes: 
+
+* Now **ALL** sounds from _Tomb Raider (1996)_, _Tomb Raider II: The Dagger of Xian_, _Tomb Raider III: The Adventures of Lara Croft_ and _Tomb Raider: Chronicles_ have been made available for use straight away! They have been re-organised into a brand new soundmap. 
+
+* 8 new "Custom" footsteps sounds have been made available in the TEN and the SAND and GRASS sounds have been separated. 
+
+* XML files to instantly change all sounds from the default TR4 to either their TR1, TR2, TR3 or TRC counterparts have been provided (along with all samples). Tomb Raider Legend, Anniversary and Underworld are planned also. No more renaming sounds and ripping them from the data files. It has now all been provided to you. 
+
+* All previously hardcoded sounds have been unlocked and given control back to the builder to change how they desire. Although some sounds are still called in by the game code: they are available now to change.
 
 
 
