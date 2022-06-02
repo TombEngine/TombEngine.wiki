@@ -715,8 +715,8 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 **_Kubsy - Lua Basics tutorial_**
 
 ## Proofreading and error checks
-**_JoeyQuint_**
-**_RemRem_**
-**_SquidShire_**
-**_Sezz_**
+- **_JoeyQuint_**
+- **_RemRem_**
+- **_SquidShire(Hispidence)_**
+- **_Sezz_**
  
