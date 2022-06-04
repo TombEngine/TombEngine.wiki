@@ -675,12 +675,12 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 ## Naming Conventions
 
 - Imagine you are reading a persons example script. let's say the example is about moving the static.
-      ```
+     ```
       LevelFuncs.!@MOvESTatIC = function()
           local KiTCHenUTENSils = GetStaticByName(Utensils)
           local tOTHEriGHTSEctor = 1024
           KiTCHenUTENSils:SetPosition(Vec3(0,tOTHErIGHTSEctor,0))
-      ```
+     ```
     - What can you notice?
 - Unfortunately, the variable naming and function naming is not great - you have lowercase and uppercase characters everywhere and also the special characters at the beginning of the function name. This is not great as this decreases readability a lot especially in a larger scripts and most importantly: retain consistency.
 
