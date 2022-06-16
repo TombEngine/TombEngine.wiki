@@ -466,30 +466,38 @@ In Lua there are 4 types of loops which may be used:
 
 - ipairs() are used to iterate through array:
     ```
-    local namesArray = {Lara, VonCroy, Seth}
+    local namesArray = {"Lara", "VonCroy", "Seth"}
+
     for index, value in ipairs(namesArray) do
-        print("Name " .. index .. " has value " .. value)
+        print("name " .. value .. " has value " .. index)
     end
-    
+
     output: 
-    Name Lara has value 1
-    Name VonCroy has value 2
-    Name Seth has value 3
+    index Lara has value 1
+    index VonCroy has value 2
+    index Seth has value 3
     ```
+
 - pairs() are similar to ipairs() but they are used with dictionary element's key and value:
 
     ```
     local inventory = {
-    small medipack = 4
-    Big Medipack = 2
-    HK ammo = 100
+    ["small medipack"] = 4,
+    ["Big Medipack"] = 2,
+    ["HK ammo"] = 100,
     }
 
-    print(You have:)
+    print("You have:")
  
     for itemName, itemValue in pairs(inventory) do
-    print(itemValue, itemName)
+        print(itemValue, itemName)
     end    
+
+    Output: 
+    You have:
+    2       Big Medipack
+    4       small medipack
+    100     HK ammo
     ```
 
 <a name="6"></a>
