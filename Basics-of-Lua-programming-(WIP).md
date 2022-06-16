@@ -8,8 +8,8 @@ This page will teach you:
 - [Mathematical operations](#2)
 - [decision-making](#3)
 - [relational and logical operators](#4)
-- [Loops](#5) - finish pair and ipairs section
-- [Tables (Arrays)](#6) - provide a simple code example
+- [Loops](#5)
+- [Tables (Arrays)](#6)
 - [Maths Library](#7)
 - [Creating functions for Volume triggers](#8)
 - [Creating functions inside the script](#9)
@@ -512,10 +512,7 @@ In Lua there are 4 types of loops which may be used:
 - in the above example, we have initialised a table (array) with 3 values, they must be enclosed with curly brace **{}**. To get a value from the table, you have to put number in the square brackets with the table name (so in the above example, it is **names[2]**)
     - In Lua, the index will **always start at 1**. In most of the other popular programming languages, the index would start at 0.
     - to retrieve the length of the table, you can put a # operator in front of the table name `print(#names) -- 3`
-- Tables are very useful feature to store multiple enemies in the same table in order to manipulate with them at the same time such as: destroying them, modify their health for each of them etc: 
-
-(do a code example here later)
-
+- Tables could be very useful feature to store multiple enemies in the same table in order to manipulate with them at the same time such as: destroying them, modify their health for each of them etc simultaneously. 
 - There are very essential methods which you can use for table manipulation which can be found here: https://www.tutorialspoint.com/lua/lua_tables.htm however these 2 will be very essential for table manipulation:
 
      - **table.insert (table, pos, value)**
@@ -586,7 +583,7 @@ Here's a list of some useful math methods you might use:
 - In order to make functions, we need to make a use of a method called `LevelFuncs` which will allow you to put the function in the volume trigger so make sure to have it or it will not appear! We can then call our function then make it equal to a `function()` and then you can make statements to execute when the function is called:
      - ```
        LevelFuncs.EnemySpawner = function()
-          -- statements go here (maybe provide my own example)
+          -- statements go here
        end
        ``` 
     - Congrats, you now have an enemyspawner function and now you can insert it to your volume trigger
