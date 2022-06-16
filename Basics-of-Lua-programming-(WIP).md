@@ -462,7 +462,35 @@ In Lua there are 4 types of loops which may be used:
    - break statement can be used to break of the loop if the loop has reached half way of executing, for example you set a variable to i = 0 and put an if statement to check if the number has reached 5, then it will execute the break statement to terminate the loop.
 
 ### 4. Pairs and Ipairs
-(continue with this later as I need more research about this)
+- `Pairs()` and `ipairs()` are functions which are mostly used with for loops, they can be used for stuff that don't have an ending point and will print out key and values for both of them. This is similar to `enumerate()` in python
+
+- ipairs() are used to iterate through array:
+    ```
+    local namesArray = {Lara, VonCroy, Seth}
+    for index, value in ipairs(namesArray) do
+        print("Name " .. index .. " has value " .. value)
+    end
+    
+    output: 
+    Name Lara has value 1
+    Name VonCroy has value 2
+    Name Seth has value 3
+    ```
+- pairs() are similar to ipairs() but they are used with dictionary element's key and value:
+
+    ```
+    local inventory = {
+    small medipack = 4
+    Big Medipack = 2
+    HK ammo = 100
+    }
+
+    print(You have:)
+ 
+    for itemName, itemValue in pairs(inventory) do
+    print(itemValue, itemName)
+    end    
+    ```
 
 <a name="6"></a>
 # Tables (arrays)
