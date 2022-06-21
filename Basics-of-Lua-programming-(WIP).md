@@ -770,6 +770,7 @@ Explanation:
 - **_Kubsy - Lua Basics tutorial_**
 
 ## Proofreading and error checks
+- **_Stranger1992_**
 - **_JoeyQuint_**
 - **_RemRem_**
 - **_SquidShire(Hispidence)_**
