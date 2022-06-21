@@ -29,7 +29,7 @@ so let's start :)
 # Variables and data types
 Variables are essential in programming, they act like containers which store some data that you have specified, variables can also be reused for different scenarios.
 
-In Lua, you can define a `Local` and a `global` variable. Local variables will exist only in that block where you defined it and initialised for example:
+In Lua, you can define a `Local` and a `global` variable. Local variables will exist only in that block where you defined them and initialised for example:
 ```
 i = 0
 while i < 10 do
@@ -38,9 +38,9 @@ while i < 10 do
   i = i + 1
 end
 ```
-In the above example the variable `name` exists only in the while loop (while loops will be explained later) hence, you cannot use it anywhere else but only inside the while loop, **local variables must have `local` keyword before declaring the variable name**. 
+In the above example the variable `name` exists only in the while loop (while loops will be explained later) hence, you cannot use it anywhere else but only inside the while loop, **local variables must have a `local` keyword before declaring the variable name**. 
 
-The `i` variable on the other hand is a global variable which can be used anywhere in the script, they can be declared by variable name and initialise it with a data that you want to store, so in the above example, **`i` will have a value of 10**. 
+The `i` variable on the other hand is a global variable which can be used anywhere in the script, it can be declared by variable name and initialise with a data that you want to store, so in the above example, **`i` will have a value of 10**. 
 
 ## Data Types
 In Lua, there are 7 types of data that you may need to use during scripting:
@@ -51,7 +51,7 @@ In Lua, there are 7 types of data that you may need to use during scripting:
   - `local WernerAngry = 'Lara, what are you doing!!'`
 ### 2. Integers
 - Integers are **whole numbers** which can be negative or non-negative (positive) again, useful for certain scenarios such as storing: health or timer, but also very useful to remove magic numbers (more on them later) 
-- To declare a integer, just declare a variable and initialise with a number:
+- To declare an integer, just declare a variable and initialise with a number:
   - `local health = 100`
   - `local negativeNumber = -6`
 ### 3. Floating-point number (decimals)
@@ -69,28 +69,28 @@ if isLaraKilled == true
 end
 ```
 ### 5. Tables
-- Tables are an array or a hash table (dictionary), and an array is a list of values. Tables are quite complex and may not be needed but still worth an explanation will be explained in [Tables (Arrays)](#6) section
+- Tables are an array or a hash tables (dictionaries), and an array is a list of values. Tables are quite complex and may not be needed but are still worth an explanation will be explained in [Tables (Arrays)](#6) section
 ### 6. Userdata
-- Userdata is a very essential data type and will be very common during TombEngine lua scripting. Userdata are **anything that is not built-in lua type**
-hence in TombEngine you will have functions and methods which are: `GetMoveableByName` or `Color.new` (explanation on these are in the Docs)
+- Userdata is a very essential data type and will be very common during TombEngine Lua scripting. Userdata are **anything that is not built-in lua type**
+hence in TombEngine, you will have functions and methods which are: `GetMoveableByName` or `Color.new` (explanation on these are in the Docs)
  - Userdata can be used like this:
    `local raptor = TEN.Objects.GetMoveableByName("raptor1")` or `Color.new(255, 255, 255)`
 
-   (pssst, you don't have to write `TEN.Objects.` if you write this in your lua file: 
+   (pssst, you don't have to write `TEN.Objects.` if you write this in your Lua file: 
     ```
     local Util = require("Util")
     Util.ShortenTENCalls()
     ```
-   `Util` variable will store another lua file which is "Util.lua" and gets its functions (that file must be present in you script folder!!!!!) which will then call the 
+   `Util` variable will store another Lua file which is "Util.lua" and gets its functions (**that file must be present in your script folder!**) which will then call the 
    `ShortenTENcalls()` function so you can save your fingers and don't have to type `TEN.Objects.` :)
    )
 ### 7. Functions
 - Functions are another data type which will be required if you want to use volume triggers within Tomb Editor. 
-- Functions are blocks of code which can be reused as many times as you like in the script and in as many volume triggers as you like. More information on functions in "Creating function for Volume triggers" and "Creating functions inside the script" sections.
+- Functions are blocks of code which can be reused as many times as you like in the script and in as many volume triggers as you like. More information on functions in the "Creating function for Volume triggers" and "Creating functions inside the script" sections.
 
 <a name="2"></a>
 # Mathematical Operations and Maths library
-In programming, you can do arithmetic operators to Integers and decimal-point numbers in order to do some calculation. In lua, there are 7 types of Arithmetic.
+In programming, you can do arithmetic operators to Integers and decimal-point numbers in order to do some calculations. In Lua, there are 7 types of Arithmetic.
 Before explaining these Operators, let's define some variables:
 ```
 local a = 10 
@@ -149,7 +149,7 @@ now we can use these 2 variables to perform arithmetic:
 
       Output: 0
       ```
-   - Explanation: since 10 divided by 5 is 2 then the remainder is 0 because it doesn't give you a "left over" number and 10 / 5 can be exactly divided which won't give you a fractional/decimal number
+   - Explanation: since 10 divided by 5 is 2 then the remainder is 0 because it doesn't give you a "leftover" number and 10 / 5 can be exactly divided which won't give you a fractional/decimal number
    - if you were to put:
       ```
       local a = 10
@@ -162,7 +162,7 @@ now we can use these 2 variables to perform arithmetic:
    - then the remainder is 4 as 10 / 6 cannot be exactly divided and it's a decimal number.
 
 ### 6. Exponent (power operator)
-- Exponent is a operator which will multiply the number by itself
+- An exponent is an operator which will multiply the number by itself
    - An exponent is performed by: `a^b` where a = number and b = number of times to multiply itself by
       ```
       local c = a^2 
@@ -188,9 +188,9 @@ All of these operators come in handy if you want to perform some sort of calcula
 <a name="3"></a>
 # Decision-making 
 
-In programming, Decision-making implies to making choices and evaluating if one condition is true or false, if either one of them is true then it will take that route however if it is false then it will take an alternative route.
+In programming, Decision-making implies making choices and evaluating if one condition is true or false, if either one of them is true then it will take that route however if it is false then it will take an alternative route.
 
-in Lua there are 3 decision making statements:
+in Lua there are 3 decision-making statements:
 - ### `if` statements
     - an if statement will check if the condition is true and if it is then it executes the code
     - ```
@@ -206,7 +206,7 @@ in Lua there are 3 decision making statements:
          print("c is 3")
       end
       ```
-     - In the above example, the if statements determines if c = 3 if it is then it prints that c contains 3 value. as you can see, you can make an inline if or a block if statement.
+     - In the above example, the if statement determine if c = 3 if it is then it prints that c contains 3 value. as you can see, you can make an inline if or a block if statement.
 
 - ### `elseif` statement 
    - elseif statement will trigger if the if statement appears to be false, you can add as many elseifs as you like
@@ -244,7 +244,7 @@ Relational and Logical operators are the types of operators which checks for com
 
 ## Relational operators
 
-In lua (and in any other programming language) you have 6 relational operators:
+In Lua (and in any other programming language) you have 6 relational operators:
 
 ### 1. Equal `==`
    - The equal sign will check if 2 variables are equal to each other
@@ -256,7 +256,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    ```
 
 ### 2. does not equal to `~=`
-   - The does not equal to if the 2 variables don't equal to each other
+   - The does not equal to if the 2 variables don't equal each other
    ```
    local a = 23
    local b = 9
@@ -268,7 +268,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    end
    ```
 ### 3. greater than `>`
-   - greater than `>` will check if the left hand side is equal to right hand side.
+   - greater than `>` will check if the left-hand side is equal to right-hand side.
    ```
    local a = 23
    local b = 9
@@ -277,7 +277,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    ```
 
 ### 4. less than `<`
-   - less than `<` is the same as greater than `>` but checks if left hand side is less than the right hand side.
+   - less than `<` is the same as greater than `>` but checks if left-hand side is less than the right-hand side.
    ```
    local a = 23
    local b = 9
@@ -286,7 +286,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    ```
 
 ### 5. greater than or equal to `>=`
-   - greater than or equal to `>=` checks if the left hand side is greater or equal to left hand side.
+   - greater than or equal to `>=` checks if the left-hand side is greater or equal to left-hand side.
    ```
    local a = 23
    local b = 22
@@ -294,7 +294,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    if a >= b then print("a is either greater than or equal to b") end
    ```
 ### 6. less than or equal to `<=` 
-   - less than or equal to `<=` checks if the left hand side is less or equal to left hand side.
+   - less than or equal to `<=` checks if the left-hand side is less or equal to left-hand side.
    ```
    local a = 23
    local b = 22
@@ -303,7 +303,7 @@ In lua (and in any other programming language) you have 6 relational operators:
    ```
 ## logical operators
 
-Again, in lua (and in any other programming language) you have 3 types of logical operators:
+Again, in Lua (and in any other programming language) you have 3 types of logical operators:
 
 ### 1. `AND` operator
 
@@ -350,7 +350,7 @@ Again, in lua (and in any other programming language) you have 3 types of logica
 <a name="5"></a>
 # Loops
 
-Loops are another important programming concept used by all programming languages. Loops execute statements over and over until a certain condition has been reached or it has been set to true. Loops are useful to repeat the same stuff over again for example loop the script until Lara has picked up the artifact or killed an enemy.
+Loops are another important programming concept used by all programming languages. Loops execute statements over and over until a certain condition has been reached or it has been set to true. Loops are useful to repeat the same stuff over again for example loop the script until Lara has picked up the artefact or killed an enemy.
 
 In Lua there are 4 types of loops which may be used:
 
@@ -394,7 +394,7 @@ In Lua there are 4 types of loops which may be used:
   statement(s)
   end
   ```
-- Where condition is the condition you specify for the while loop to test if it true or not.
+- Where the condition is the condition you specify for the while loop to test if it is true or not.
 - Example: 
   ```
   local name = "Hi I'm Lara Croft!"
@@ -426,10 +426,10 @@ In Lua there are 4 types of loops which may be used:
    ```
 
 ### 3. Repeat ... until loop 
-- Repeat ... until loop is another loop which is similar to a while loop however, the repeat loop will check if the condition is true at the **bottom of the loop**
-- this means that in a while loop if the condition is true initially, then the while loop will not execute. However, if the repeat until loop is true initially, it will still run the statements but then it will stop.
+- Repeat ... until the loop is another loop which is similar to a while loop however, the repeat loop will check if the condition is true at the **bottom of the loop**
+- this means that in a while loop if the condition is true initially, then the while loop will not execute. However, if the repeat until the loop is true initially, it will still run the statements but then it will stop.
 
-- the syntax for a repeat until loop is:
+- the syntax for a repeat until the loop is:
   ```
   repeat
   statement(s)
@@ -458,13 +458,13 @@ In Lua there are 4 types of loops which may be used:
   - "Von Croy"
   ```
 
-- there is a keyword that it may also be useful which is a `break` statement which will terminate the loop.
-   - break statement can be used to break of the loop if the loop has reached half way of executing, for example you set a variable to i = 0 and put an if statement to check if the number has reached 5, then it will execute the break statement to terminate the loop.
+- there is a keyword that may also be useful which is a `break` statement which will terminate the loop.
+   - break statement can be used to break the loop if the loop has reached halfway to executing, for example, if you set a variable to i = 0 and put an if statement to check if the number has reached 5, then it will execute the break statement to terminate the loop.
 
 ### 4. Pairs and Ipairs
-- `Pairs()` and `ipairs()` are functions which are mostly used with for loops, they can be used for stuff that don't have an ending point and will print out key and values for both of them. This is similar to `enumerate()` in python
+- `Pairs()` and `ipairs()` are functions which are mostly used for loops, they can be used for stuff that don't have an ending point and will print out key and values for both of them. This is similar to `enumerate()` in python
 
-- ipairs() are used to iterate through array:
+- ipairs() is used to iterate through an array:
     ```
     local namesArray = {"Lara", "VonCroy", "Seth"}
 
@@ -478,7 +478,7 @@ In Lua there are 4 types of loops which may be used:
     index Seth has value 3
     ```
 
-- pairs() are similar to ipairs() but they are used with dictionary element's key and value:
+- pairs() are similar to ipairs() but they are used with the dictionary element's key and value:
 
     ```
     local inventory = {
@@ -503,16 +503,16 @@ In Lua there are 4 types of loops which may be used:
 <a name="6"></a>
 # Tables (arrays)
 
-- In Programming, **arrays** are a list of values which contain multiple values with the same data type. In lua, they are called **tables**. An index in an array is the position where the value is in for example:
+- In Programming, **arrays** are a list of values which contain multiple values with the same data type. In Lua, they are called **tables**. An index in an array is the position where the value is in for example:
    ```
    local names = {"Lara", "Zip", "Winston"}
    print(names[2])
    Output: Zip
    ```
-- in the above example, we have initialised a table (array) with 3 values, they must be enclosed with curly brace **{}**. To get a value from the table, you have to put number in the square brackets with the table name (so in the above example, it is **names[2]**)
+- in the above example, we have initialised a table (array) with 3 values, they must be enclosed with curly brace **{}**. To get a value from the table, you have to put the number in the square brackets with the table name (so in the above example, it is **names[2]**)
     - In Lua, the index will **always start at 1**. In most of the other popular programming languages, the index would start at 0.
     - to retrieve the length of the table, you can put a # operator in front of the table name `print(#names) -- 3`
-- Tables could be very useful feature to store multiple enemies in the same table in order to manipulate with them at the same time such as: destroying them, modify their health for each of them etc simultaneously. 
+- Tables could be a very useful feature to store multiple enemies in the same table in order to manipulate them at the same time such as: destroying them, modifying their health for each of them etc simultaneously. 
 - There are very essential methods which you can use for table manipulation which can be found here: https://www.tutorialspoint.com/lua/lua_tables.htm however these 2 will be very essential for table manipulation:
 
      - **table.insert (table, pos, value)**
@@ -574,13 +574,13 @@ Here's a list of some useful math methods you might use:
 <a name="8"></a>
 # Creating functions for volume triggers
 
-- In the earlier section (Variables and data types) we have learned that functions are blocks of code which can be used as many times as you like and also in many volume triggers. 
+- In the earlier section (Variables and data types) we learned that functions are blocks of code that can be used as often as you like and in many volume triggers. 
 
 - This section will show you have to create functions for volume triggers.
 
 ## Creating functions
 
-- In order to make functions, we need to make a use of a method called `LevelFuncs` which will allow you to put the function in the volume trigger so make sure to have it or it will not appear! We can then call our function then make it equal to a `function()` and then you can make statements to execute when the function is called:
+- In order to make functions, we need to make use of a method called `LevelFuncs` which will allow you to put the function in the volume trigger so make sure to have it or it will not appear! We can then call our function then make it equal to a `function()` and then you can make statements to execute when the function is called:
      - ```
        LevelFuncs.EnemySpawner = function()
           -- statements go here
@@ -590,14 +590,14 @@ Here's a list of some useful math methods you might use:
 
 ## Volume triggers and how to use them 
 
-- Volume triggers are a new special trigger in TEN which allow you to put lua functions inside, you have 2 kinds of triggers: **Sphere** and **Cube**
+- Volume triggers are a new special trigger in TEN which allow you to put Lua functions inside, you have 2 kinds of triggers: **Sphere** and **Cube**
 Both can be resized and moved freely and they are not tied to the floor, this is great!
 
 - To insert a volume trigger, you need to have 2 buttons on your top bar shown:
 
 ![image](https://user-images.githubusercontent.com/80340234/170842318-33dba8e1-19ed-4951-9b20-d7a473285145.png)
 
-- if you do not then you can right click on your toolbar -> customize -> move the sphere and cube triggers to the right hand side of the window and press apply, as shown in the pictures:
+- if you do not then you can right-click on your toolbar -> customize -> move the sphere and cube triggers to the right-hand side of the window and press apply, as shown in the pictures:
 
 ![image](https://user-images.githubusercontent.com/80340234/170842332-0d162b3f-2bed-426c-9b56-b1f918c64b75.png)
 
@@ -607,14 +607,14 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 
 ![image](https://user-images.githubusercontent.com/80340234/170842387-31c95b11-9fdf-450b-a6a9-97d89b34aa5e.png)
 
-- If you double click on them, you will have a little window shown:
+- If you double-click on them, you will have a little window shown:
 
 ![image](https://user-images.githubusercontent.com/80340234/170842362-3379f06e-5cc5-4a80-989c-890adb633597.png)
 
-- As you can see, the volume triggers can be activated by anything not just Lara, so you can have these triggers triggered by a enemy, camera, moveable or by even a static! On the right hand side is where you place your function accordingly. You have 3 states:
-    - OnEnter - this will trigger the volume once Lara or other object **enters the volume trigger**
-    - OnInside - Triggers the volume when Lara or other object are **inside the volume trigger and it will trigger per game frame**
-    - OnLeave - Triggers the volume when Lara or other object **leaves the volume trigger**
+- As you can see, the volume triggers can be activated by anything, not just Lara, so you can have these triggers triggered by an enemy, a camera, moveable or by even a static! On the right-hand side is where you place your function accordingly. You have 3 states:
+    - OnEnter - this will trigger the volume once Lara or another object **enters the volume trigger**
+    - OnInside - Triggers the volume when Lara or other objects are **inside the volume trigger and it will trigger per game frame**
+    - OnLeave - Triggers the volume when Lara or another object **leaves the volume trigger**
 
 - So as you can see with volume triggers, you can do a lot of new and exciting stuff! I will be looking forward to what you create with these :)
 
@@ -629,10 +629,10 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 
 ### What is Delta Time and how to use it?
 
-- Imagine you have a 10x10 room and there's a static on the other end of the room and Lara on the another. You decide to create a function which will move the static across the room with a velocity of 2 clicks to the right in OnControlPhase() **per frame**. Everything goes right and it's all good however what if you have a potato pc and your game decides to lag? Well here's the problem as the static will teleport instead of moving at a constant velocity whereas on another pc - powerful with constant 30 fps, will act normally. This is the problem and you have to solve it and the way to solve it is by using delta time (dt) for your OnControlPhase()
+- Imagine you have a 10x10 room and there's a static on the other end of the room and Lara on the another. You decide to create a function which will move the static across the room with a velocity of 2 clicks to the right in OnControlPhase() **per frame**. Everything goes right and it's all good however what if you have a potato pc and your game decides to lag? Well here's the problem the static will teleport instead of moving at a constant velocity whereas on another pc - powerful with constant 30 fps, will act normally. This is the problem and you have to solve it. The way to solve it is by using delta time (dt) for your OnControlPhase()
     - Delta time is the time difference between the last frame and the current time (i.e time difference to render the frame)
 
-(provide example here later)  
+(provide an example here later)  
 
 <a name="9"></a>
 # Creating functions inside the script
@@ -640,16 +640,15 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 - You can also create functions (also called as subprograms) while scripting, remember a function is a block of code which can be executed as many times as you like.
 
 - the syntax for creating functions is:
-    ```
-    optional function scope function function name( argument1, argument2, argument3........,argumentn)
+    ```optional function scope function function name( argument1, argument2, argument3........,argumentn)
     function_body
     return parameter_result (separated by comma)
     end
     ```
     - where:
       - Optional function scope - scope of the function, local or global.
-      - function name - name of your function
-      - arguments - arguments to be passed in to process the value (This is optional - you can leave it blank, it depends what your function will do.)
+      - function name - the name of your function
+      - arguments - Arguments to be passed in to process the value (This is optional - you can leave it blank, it depends on what your function will do.)
       - function body - statements which will be done once the function is called and if any arguments have been passed in
       - return - returns the value from the process inside the function separated by commas meaning you can return multiple values (optional)
 ```
@@ -670,8 +669,8 @@ Explanation:
 - The `LevelFuncs.Onstart = function()` will be executed once you start the game, it will call the function `InitSentence()`
 - Inside the `InitSentence()` function, you have:
     - a variable `laraChatting` to make a string variable where Lara says something
-    - another variable `text` which uses `DisplayString()` to customise the string, the text is 500 pixels both along the x and y axis and a colour of red.
-    - `ShowString()` used to actually display the string on screen for 6 seconds.
+    - another variable `text` which uses `DisplayString()` to customise the string, the text is 500 pixels both along the x and y-axis and colour of red.
+    - `ShowString()` is used to actually display the string on screen for 6 seconds.
 
 - This results in:
 
@@ -681,9 +680,9 @@ Explanation:
 <a name="10"></a>
 # Programming readability
 
-- Programming can be a fun task sometimes, you write code and bam it works as expected. However, there's one thing you need to consider especially if you want to share the code with others, and that is: readability. You do not want a really messy code in your script, that is neither good for you nor for others when you share because:
+- Programming can be a fun task sometimes, you write code and bam it works as expected. However, there's one thing you need to consider especially if you want to share the code with others, and that is readability. You do not want a really messy code in your script, that is neither good for you nor for others when you share because:
     - 1) Will make debugging difficult
-    - 2) will be difficult to read your own code and understanding it.
+    - 2) will be difficult to read your own code and understand it.
 
 - Here are some good techniques to improve readability in your code:
 
@@ -693,12 +692,12 @@ Explanation:
 
     - `Color(245,134,100)`
 
-- What can you notice about this command? Sure you know that you're defining a new colour which will have those rgb values, ok perfect! Now let's take a look at another example. 
+- What can you notice about this command? Sure you know that you're defining a new colour which will have those RGB values, ok perfect! Now let's take a look at another example. 
 - Say you are creating a new object or an enemy: 
     - `local newRaptor = Moveable.new(ObjID.RAPTOR, "raptor", Vec3(25674, 34, 12456), Rotation(0,0,0), 100, 0, 0, 10, 0, {0,0,0,0,0,0})`
-- Now this is an extreme problem, because you are now dealing with random numbers which you do not know what they mean, for example: what does - `{0,0,0,0,0,0}` this mean? or a bunch of 0s or a 10? Now you're in a panic mode.
-- These numbers are called **Magic numbers**. Magic numbers is when you have numbers in your code but they do not give you a clear explanation of what they do, meaning they will hold you back because you need to fully understand what they mean and traverse either through code or the docs to find out if necessary and that will be time consuming, and it's a bad practice in general.
-- One way to fix this is to define variables which will help dealing with those pesky magic numbers:
+- Now this is an extreme problem because you are now dealing with random numbers which you do not know what they mean, for example: what does - `{0,0,0,0,0,0}` mean? or a bunch of 0s or a 10? Now you're in panic mode.
+- These numbers are called **Magic numbers**. Magic numbers is when you have numbers in your code but they do not give you a clear explanation of what they do, meaning they will hold you back because you need to fully understand what they mean and traverse either through code or the docs to find out if necessary and that will be time-consuming, and it's a bad practice in general.
+- One way to fix this is to define variables which will help deal with those pesky magic numbers:
     ```
     local raptorPosition = Vec3.new(25674, 34, 12456)
     local raptorRotation = Rotation.new(0,0,0)
@@ -711,12 +710,12 @@ Explanation:
 
     local newRaptor = Moveable.new(ObjID.RAPTOR, "raptor", raptorPosition, raptorRotation, raptorRoomLocation, raptorAnimNumber, raptorFrameNumber, raptorHealth, raptorOcb, raptorAINumber)
     ```
-- Now as you can see this is extremely nice and better, you now eliminated magic numbers and you know what each fields do and make readability and debugging much easier for you and for other. Congrats :) 
+- Now as you can see this is extremely nice and better, you now eliminated magic numbers and you know what each field do and make readability and debugging much easier for you and for other. Congrats :) 
 
 ## Comments 
 - You can also comment your code or comment the code out completely to debug a certain issue, it will be ignored by the compiler (or TEN itself). 
-- To make a single line comment, you should use double dash `--` symbol
-    - `local number = 12 -- This will comment the variable line`
+- To make a single-line comment, you should use a double dash `--` symbol
+    - `local number = 12 -- This will comment on the variable line`
 - Or if you can multiple lines commented out, you should use `--[[ --]]` symbol
     - ``` 
       --[[
@@ -726,11 +725,11 @@ Explanation:
       local holyObject = "Del's calculator"
       --]]
       ```
-- As you can see, comments are useful for commenting what is going on in the code and debug easily.
+- As you can see, comments are useful for commenting on what is going on in the code and debugging easily.
 
 ## Naming Conventions
 
-- Imagine you are reading a persons example script. let's say the example is about moving the static.
+- Imagine you are reading a person's example script. let's say the example is about moving the static.
      ```
       LevelFuncs.!@MOvESTatIC = function()
           local KiTCHenUTENSils = GetStaticByName(Utensils)
@@ -738,9 +737,9 @@ Explanation:
           KiTCHenUTENSils:SetPosition(Vec3(0,tOTHErIGHTSEctor,0))
      ```
     - What can you notice?
-- Unfortunately, the variable naming and function naming is not great - you have lowercase and uppercase characters everywhere and also the special characters at the beginning of the function name. This is not great as this decreases readability a lot especially in a larger scripts and most importantly: retain consistency.
+- Unfortunately, the variable naming and function naming is not great - you have lowercase and uppercase characters everywhere and also the special characters at the beginning of the function name. This is not great as this decreases readability a lot, especially in a larger script and most importantly: retains consistency.
 
-- To combat this, in programming, we have a term called **Naming Conventions**. Naming Conventions are naming rules for variables, functions, classes that you, your friend, your corporation, or anyone has set.
+- To combat this, in programming, we have a term called **Naming Conventions**. Naming Conventions are naming rules for variables, functions, and classes that you, your friend, your corporation, or anyone has set.
 
 - There are several naming conventions but 3 most popular are:
 
@@ -755,11 +754,11 @@ Explanation:
 - I use CamelCase for variable naming.
 
 ### snake_case
-- snake_case is also a popular name convention. Snake_case refers to names instead of being connecter together, they are separated with an underscore (_) between them.
+- snake_case is also a popular name convention. Snake_case refers to names instead of being connected together, they are separated with an underscore (_) between them.
      - `LevelFuncs.move_static = function()`
 - I don't use it, but you can use it for functions and variables.
 
-- Naming conventions aren't tied to each thing for example you don't have to stricly use PascalCase for functions just because someone has that aswell. 
+- Naming conventions aren't tied to each thing for example you don't have to strictly use PascalCase for functions just because someone has that as well. 
 
 
 <a name="11"></a>
