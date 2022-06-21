@@ -652,8 +652,31 @@ Both can be resized and moved freely and they are not tied to the floor, this is
       - arguments - arguments to be passed in to process the value (This is optional - you can leave it blank, it depends what your function will do.)
       - function body - statements which will be done once the function is called and if any arguments have been passed in
       - return - returns the value from the process inside the function separated by commas meaning you can return multiple values (optional)
+```
+local Util = require("Util")
+Util.ShortenTENCalls()
 
-(do a code example here later)
+function InitSentence()
+    local laraChatting = "Lara: Get me that code, OR ELSE!"
+    local text = DisplayString(laraChatting, 500, 500, Color.new(255,0,0))
+    ShowString(text, 6)
+end
+
+LevelFuncs.OnStart = function() 
+    InitSentence()
+end
+```
+Explanation:
+- The `LevelFuncs.Onstart = function()` will be executed once you start the game, it will call the function `InitSentence()`
+- Inside the `InitSentence()` function, you have:
+    - a variable `laraChatting` to make a string variable where Lara says something
+    - another variable `text` which uses `DisplayString()` to customise the string, the text is 500 pixels both along the x and y axis and a colour of red.
+    - `ShowString()` used to actually display the string on screen for 6 seconds.
+
+- This results in:
+
+![ff](https://user-images.githubusercontent.com/80340234/174853723-b595ccf2-c5ed-44d3-9ab2-ee292b5331ee.png)
+
 
 <a name="10"></a>
 # Programming readability
