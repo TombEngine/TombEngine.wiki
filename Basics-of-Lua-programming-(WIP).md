@@ -17,16 +17,16 @@ This page will teach you:
 - [Conclusion](#11)
 - [Credits](#12)
 
-If you would like to learn more complex and stuff about Lua, check out the official documentation:
+If you would like to learn more complex and in-depth stuff about Lua, check out the official documentation:
 https://www.lua.org/pil/contents.html
 
-If you feel ready to create some interesting setups and modify them then check out this page:
+If you feel ready to create some interesting setups then check out the scripting tutorial:
 https://github.com/MontyTRC89/TombEngine/wiki/Lua-Script-Tutorials
 
-so let's start :)
+Let's start! :)
 
 <a name="1"></a>
-# Variables and data types
+# Variables and Data Types
 Variables are essential in programming, they act like containers which store some data that you have specified, variables can also be reused for different scenarios.
 
 In Lua, you can define a `Local` and a `global` variable. Local variables will exist only in that block where you defined them and initialised for example:
