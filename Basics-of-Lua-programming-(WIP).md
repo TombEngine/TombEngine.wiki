@@ -1,23 +1,23 @@
 # Lua basics
 _By Kubsy_
 
-Hi and welcome to the basics of Lua where this page will teach you about basic programming theory in Lua straight on point so you can start making Lua scripts for TombEngine.
+Hi and welcome to the basics of Lua! This page will launch straight to the point teaching you about basic programming theory to get you started making Lua scripts for TombEngine.
 
 This page will teach you:
-- [Variables and data types](#1)
-- [Mathematical operations](#2)
-- [decision-making](#3)
-- [relational and logical operators](#4)
+- [Variables and Data Types](#1)
+- [Mathematical Operations](#2)
+- [Decision-Making](#3)
+- [Relational and Logical Operators](#4)
 - [Loops](#5)
 - [Tables (Arrays)](#6)
 - [Maths Library](#7)
-- [Creating functions for Volume triggers](#8)
-- [Creating functions inside the script](#9)
-- [Programming readability](#10)
+- [Creating Functions for Volume Triggers](#8)
+- [Creating Functions Inside the Script](#9)
+- [Programming Readability](#10)
 - [Conclusion](#11)
 - [Credits](#12)
 
-If you would like to learn more in-depth and more complicated stuff about Lua check out here:
+If you would like to learn more complex and stuff about Lua, check out the official documentation:
 https://www.lua.org/pil/contents.html
 
 If you feel ready to create some interesting setups and modify them then check out this page:
