@@ -1168,6 +1168,7 @@ Samples can be downloaded [HERE](https://drive.google.com/open?id=15-6rr4cLmVeuk
 <details>
 <Summary>Tomb Raider II</summary>
 
+Samples can be downloaded [HERE](https://drive.google.com/open?id=14tpMcMeX7HwpXpP1SBPGjW84UhNuI6eh&authuser=danieljsmith1992%40gmail.com&usp=drive_fs)
 ```
 <?xml version="1.0"?>
 <WadSounds xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
@@ -2473,7 +2474,8 @@ Sorry: not ready yet!
 </details>
 
 <details>
-<summary>Tomb Raider Chronicles</summary>
+## <summary>Tomb Raider Chronicles</summary>
+Samples can be downloaded [HERE](https://drive.google.com/open?id=1GZoCDtMD7r9cGEaXZ9TS5W1J8Ww1mhs8&authuser=danieljsmith1992%40gmail.com&usp=drive_fs)
 ```
 <?xml version="1.0"?>
 <WadSounds xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
