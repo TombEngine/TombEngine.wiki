@@ -32,7 +32,8 @@ Now let's move on and go into the comparison a bit more deeply by taking a look 
 
 See this script from Tomb Raider IV. This will be a familiar site to many who have used the level editor or subsequent improvements. In this script, you can see that there are some puzzle items, the sky clouds' colour and speed, the level name, and the data file for the level. 
 
-```[Level]
+```
+[Level]
 Puzzle= 1,Nitrous Oxide Feeder, $0004,$0300,$0000,$0000,$0000,$0002
 Puzzle= 2,Car-Jack, $0000,$0400,$4000,$8000,$4000,$0002
 Puzzle= 4,Roof Key, $0000,$0300,$4000,$d000,$b000,$0002
@@ -69,40 +70,21 @@ Citadel Gate
 ```
 No matter where you have them, as long as they are there in the English.txt file then they are in the right place.
 
-Now lets take a look at the Lua equivalent and then I will explain what each one means.
+Now lets take a look at the Lua equivalent and then I will explain what each one means. Please note that at this stage, as I have not discussed about proper indentation and formatting of your Lua scripts, I have removed the ```TABS``` and condensed things down.
 
 ### Strings.Lua
 
-```city = {
-	"Citadel Gate", ---English
-},
-cjack = {
-	"Car-Jack", ---English
-},
-roofK = {
-	"Roof Key", ---English
-},
-code1 = {
-	"Weapon Code Key", ---English
-},
-mine = {
-	"Mine Detonator",  ---English
-},
-valve1 = {
-	"Valve Pipe", 	---English
-},
-nitro2 = {
-	"Nitrous Oxide Cannister",	---English
-},
-cjackb = {
-	"Car-Jack Body",	---English
-},
-chandle = {
-	"Handle",	---English
-},
-mine1 = {
-	"Mine Detonator Body", ---English
-},
+```
+city = {"Citadel Gate",},
+cjack = { "Car-Jack",},
+roofK = { "Roof Key",},
+code1 = { "Weapon Code Key",},
+mine = { "Mine Detonator",},
+valve1 = {"Valve Pipe",},
+nitro2 = {"Nitrous Oxide Cannister",},
+cjackb = {"Car-Jack Body",},
+chandle = {"Handle",},
+mine1 = { "Mine Detonator Body",},
 ```
 ### Gameflow.Lua
 
@@ -117,188 +99,21 @@ city = Level.new();
 	city.layer1 = Flow.SkyLayer.new(Color.new(56,72,8),16)
 	city.farView = 20
 		city.objects = {	
-		InventoryItem.new(
-			"nitro1", --Name in Strings.lua 
-			InvID.PUZZLE_ITEM1, 
-			0,--yOffset
-			1, -- Scale
-			Rotation.new(0, 0, 0),
-			RotationAxis.Y,
-			-1,
-			ItemAction.USE
-		),
-		InventoryItem.new(
-			"cjack", 
-			InvID.PUZZLE_ITEM2, 
-			-25, --yOffset 
-			1, -- Scale
-			Rotation.new(0, 0, 90),
-			RotationAxis.Y,
-			-1,
-			ItemAction.USE
-		),
-		InventoryItem.new(
-			"roofK", 
-			InvID.PUZZLE_ITEM4, 
-			0,
-			1,
-			Rotation.new(-45, 180, 90),
-			RotationAxis.Y,
-			-1,
-			ItemAction.USE
-		),
-		InventoryItem.new(
-			"code1", 
-			InvID.PUZZLE_ITEM5, 
-			50,
-			1,
-			Rotation.new(-90, 0, 90),
-			RotationAxis.Y,
-			2,
-			ItemAction.USE
-		),
-		InventoryItem.new(
-			"mine", 
-			InvID.PUZZLE_ITEM8, 
-			50,
-			0.5,
-			Rotation.new(0, 0, 0),
-			RotationAxis.Y,
-			2,
-			ItemAction.USE
-		),
-		InventoryItem.new(
-			"valve1", 
-			InvID.PUZZLE_ITEM1_COMBO1, 
-			50,
-			0.5,
-			Rotation.new(0, 0, 0),
-			RotationAxis.Y,
-			2,
-			ItemAction.USE
-		),
-		InventoryItem.new(
-			"ppillar", 
-			InvID.PUZZLE_ITEM11, 
-			0,--yOffset
-			1, -- Scale
-			Rotation.new(0, 0, 0),
-			RotationAxis.Y,
-			-1,
-			ItemAction.USE
-		),
-		InventoryItem.new(
-			"nitro2", 
-			InvID.PUZZLE_ITEM1_COMBO2, 
-			0,--yOffset
-			1, -- Scale
-			Rotation.new(0, 0, 0),
-			RotationAxis.Y,
-			-1,
-			ItemAction.USE
-		),
-		InventoryItem.new(
-			"cjackb", 
-			InvID.PUZZLE_ITEM2_COMBO1, 
-			0,--yOffset
-			1, -- Scale
-			Rotation.new(0, 0, 0),
-			RotationAxis.Y,
-			-1,
-			ItemAction.USE
-		),
-		InventoryItem.new(
-			"chandle", 
-			InvID.PUZZLE_ITEM2_COMBO2, 
-			0,--yOffset
-			1, -- Scale
-			Rotation.new(0, 0, 0),
-			RotationAxis.Y,
-			-1,
-			ItemAction.USE
-		),
-		InventoryItem.new(
-			"mine1", 
-			InvID.PUZZLE_ITEM8_COMBO1, 
-			0,--yOffset
-			1, -- Scale
-			Rotation.new(0, 0, 0),
-			RotationAxis.Y,
-			-1,
-			ItemAction.USE
-		),
-		InventoryItem.new(
-			"mine2", 
-			InvID.PUZZLE_ITEM8_COMBO2, 
-			0,--yOffset
-			1, -- Scale
-			Rotation.new(0, 0, 90),
-			RotationAxis.Y,
-			-1,
-			ItemAction.USE
-		),
-		InventoryItem.new(
-			"breast", 
-			InvID.PICKUP_ITEM6, 
-			0,--yOffset
-			1, -- Scale
-			Rotation.new(0, 0, 0),
-			RotationAxis.Y,
-			-1,
-			ItemAction.EXAMINE
-		),
-		InventoryItem.new(
-			"horuslg", 
-			InvID.PICKUP_ITEM7, 
-			0,--yOffset
-			0.5, -- Scale
-			Rotation.new(0, 0, 0),
-			RotationAxis.Y,
-			-1,
-			ItemAction.EXAMINE
-		),
-		InventoryItem.new(
-			"horusrg", 
-			InvID.PICKUP_ITEM8, 
-			0,--yOffset
-			0.5, -- Scale
-			Rotation.new(0, 0, 0),
-			RotationAxis.Y,
-			-1,
-			ItemAction.EXAMINE
-		),
-		InventoryItem.new(
-			"horuslga", 
-			InvID.PICKUP_ITEM9, 
-			0,--yOffset
-			0.5, -- Scale
-			Rotation.new(0, 0, 90),
-			RotationAxis.Y,
-			-1,
-			ItemAction.EXAMINE
-		),
-		InventoryItem.new(
-			"horusrga", 
-			InvID.PICKUP_ITEM10, 
-			0,--yOffset
-			0.5, -- Scale
-			Rotation.new(0, 0, 90),
-			RotationAxis.Y,
-			-1,
-			ItemAction.EXAMINE
-		),
+		InventoryItem.new("nitro1",InvID.PUZZLE_ITEM1,0,1,Rotation.new(0, 0, 0),RotationAxis.Y,-1,ItemAction.USE),
+		InventoryItem.new("cjack",InvID.PUZZLE_ITEM2,-25,1,Rotation.new(0, 0, 90),RotationAxis.Y,-1,ItemAction.USE),
+		InventoryItem.new("roofK",InvID.PUZZLE_ITEM4,0,1,Rotation.new(-45, 180, 90),RotationAxis.Y,-1,ItemAction.USE),
+		InventoryItem.new("code1",InvID.PUZZLE_ITEM5,50,1,Rotation.new(-90, 0, 90),RotationAxis.Y,2,ItemAction.USE),
+		InventoryItem.new("mine",InvID.PUZZLE_ITEM8,50,0.5,Rotation.new(0, 0, 0),RotationAxis.Y,2,ItemAction.USE),
+		InventoryItem.new("valve1",InvID.PUZZLE_ITEM1_COMBO1,50,0.5,Rotation.new(0, 0, 0),RotationAxis.Y,2,ItemAction.USE),
+		InventoryItem.new("nitro2",InvID.PUZZLE_ITEM1_COMBO2,0,1,Rotation.new(0, 0, 0),RotationAxis.Y,-1,ItemAction.USE),
+		InventoryItem.new("cjackb",InvID.PUZZLE_ITEM2_COMBO1,0,1,Rotation.new(0, 0, 0),RotationAxis.Y,-1,ItemAction.USE),
+		InventoryItem.new("chandle",InvID.PUZZLE_ITEM2_COMBO2,0,1,Rotation.new(0, 0, 0),RotationAxis.Y,-1,ItemAction.USE),
+		InventoryItem.new("mine1",InvID.PUZZLE_ITEM8_COMBO1,0,1,Rotation.new(0, 0, 0),RotationAxis.Y,-1,ItemAction.USE),
+		InventoryItem.new("mine2",InvID.PUZZLE_ITEM8_COMBO2,0,1,Rotation.new(0, 0, 90),RotationAxis.Y,-1,ItemAction.USE),
+Flow.AddLevel(city);
+
 ```
-I know that was a lot to take in so let me break down each line to from their TRLE to Lua equivalents.
 
-| TRLE File   | Lua File | 
-| ----------- | ----------- |
-| ```[Level]``` | ```city.nameKey = "city";``` | 
-
-This is the first line that goes into creating a new level. It is telling the engine that you want a new level, called the name of the level you want to create 
-
-| TRLE File   | Lua File | 
-| ----------- | ----------- |
-| ```[Level]``` | ```city.nameKey = "city";``` | 
 
 
 
