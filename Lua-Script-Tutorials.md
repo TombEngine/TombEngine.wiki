@@ -2,14 +2,25 @@ Note: For the Lua API documentation (a complete list of the Lua functions and ta
 
 # Contents:
 
-[1. Obelisk Puzzle](#1)
+[1. TRLE to Lua Functions Table](#1)
 
-[2. Sequence Switch Puzzle](#2)
+[2. Obelisk Puzzle](#2)
 
-[3. Infinite Enemy Random Respawn](#3)
+[3. Sequence Switch Puzzle](#3)
+
+[4. Infinite Enemy Random Respawn](#4)
 
 <a name="1"></a>
-# 1. Obelisk Puzzle
+# 1. TRLE to Lua.
+
+> Introduction
+
+To start off with, this section will explain in laymans terms how actually create and program Lua Scripts specifically for Tomb Engine. For those who are familiar with Tomb Raider Next Generation (TRNG) or even Tomb Raider Level Editor (TRLE) then this first guide as a gateway to help veteran and new builders understand how Lua defines level scripts and how to program.
+
+> Scripting A New Level 
+
+<a name="2"></a>
+# 2. Obelisk Puzzle
 
 In TR4, Lara can use three turn switches to rotate obelisks to point toward an object she wishes to attain. In TEN, the hardcoded behavior for these objects was removed - instead you can use LUA to create a variation of this puzzle that suits your needs.
 
@@ -67,8 +78,8 @@ LevelFuncs.OnControlPhase = function()
     end
 end
 ```
-<a name="2"></a>
-# 2.  Sequence Switch Puzzle
+<a name="3"></a>
+# 3.  Sequence Switch Puzzle
 
 In TR4, Lara finds three switches that open different doors based on the order she pressed them in. As with above, you can use LUA to reconstruct this kind of puzzle in TEN according to your needs.
 
@@ -167,8 +178,8 @@ LevelFuncs.OnControlPhase = function(delta)
     end
 end
 ```
-<a name="3"></a>
-# 3. Infinite Enemy Random Respawn
+<a name="4"></a>
+# 4. Infinite Enemy Random Respawn
 
 In this example, we demonstrate the use of a callback function that is used for when a baddy is killed. This script creates a new enemy when the previous one is killed, and will keep doing so indefinitely. The new enemy is randomly spawned between three locations, which are represented by camera targets. (We are using camera targets only because they are a simple object that appears invisible during the game.)
 
