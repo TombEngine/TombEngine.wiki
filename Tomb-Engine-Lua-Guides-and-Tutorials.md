@@ -13,7 +13,9 @@ Note: For the Lua API documentation (a complete list of the Lua functions and ta
 <a name="1"></a>
 # 1. TRLE to Lua.
 
-## IntroductiTo start off with, this section will explain, in simple terms how actually create and program Lua Scripts specifically for Tomb Engine. For those who are familiar with Tomb Raider Next Generation (TRNG) or even Tomb Raider Level Editor (TRLE) then this guide as a gateway for veteran and new builders understand how Lua defines level scripts and how to program things in Lua for Tomb Engine. 
+## Introduction.
+
+To start off with, this section will explain, in simple terms how actually create and program Lua Scripts specifically for Tomb Engine. For those who are familiar with Tomb Raider Next Generation (TRNG) or even Tomb Raider Level Editor (TRLE) then this guide as a gateway for veteran and new builders understand how Lua defines level scripts and how to program things in Lua for Tomb Engine. 
 
 ## Scripting A New Level
 
