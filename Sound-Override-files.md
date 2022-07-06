@@ -1,6 +1,6 @@
 In celebration of the fact that Tomb Engine supports objects from all classic games: I wanted to create some handy files that will allow a builder to very quickly and easily change ALL of Lara's sounds from their default TR4 sounds to another entry in the series. 
 
-Installation.
+# Installation.
 
 Expand the game you want and copy the whole code block provided (tip: there is a copy all button on the top right of the box) and save as an .XML file (you can do this in Notepad) and simply add it to your level in the "Level Settings > Sound Info" stack and drag it to the top. 
 
