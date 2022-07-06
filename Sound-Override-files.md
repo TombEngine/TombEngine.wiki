@@ -2475,7 +2475,7 @@ Sorry: not ready yet!
 
 <details>
 <summary> Tomb Raider Chronicles</summary>
-Samples can be downloaded [HERE](https://drive.google.com/open?id=1GZoCDtMD7r9cGEaXZ9TS5W1J8Ww1mhs8&authuser=danieljsmith1992%40gmail.com&usp=drive_fs)
+Samples can be downloaded [HERE]((https://drive.google.com/open?id=1GZoCDtMD7r9cGEaXZ9TS5W1J8Ww1mhs8&authuser=danieljsmith1992%40gmail.com&usp=drive_fs)
 
 ```
 <?xml version="1.0"?>
