@@ -31,10 +31,10 @@ Let's start! :)
 Variables are an essential feature of every scripting language. They serve as containers that store specified information, be it text, numbers, or userdata, and allow you to manipulate their contents in many scenarios.
 
 In Lua, you can define **local** and **global** variables:
-- **Local*** variables exist **only within** the code block in which they are defined.
+- **Local** variables exist **only within** the code block in which they are defined.
 - **Global** variables exist **script-wide** and can be accessed from anywhere.
 
-(Quick aside: the following is an example of a **code block**. Instructions belonging to the block are typically **inset with a tab** for ease of readability. A key detail to remember: in Lua, **blocks are always closed with the keyword `end` at the bottom!**)
+(Quick aside: the following is an example of a **code block**. Instructions belonging to the block are typically **inset with a tab** for ease of readability. A key detail to remember: in Lua, **blocks are always closed with the keyword** `end` **at the bottom!**)
 ```
 i = 0
 while i < 10 do
@@ -43,7 +43,7 @@ while i < 10 do
   i = i + 1
 end
 ```
-In the above example, the local variable `name`, defining the string of text `"TombEngine"`, exists **only within the block** of this `while` loop (loops will be explained later). This means it cannot be used anywhere **except** inside of it. **Every local variable must have the `local` keyword before the declaration of its name.**
+In the above example, the local variable `name`, defining the string of text `"TombEngine"`, exists **only within the block** of this `while` loop (loops will be explained later). This means it cannot be used anywhere **except** inside of it. **Every local variable must have the** `local` **keyword before the declaration of its name.**
 
 Meanwhile, the global variable `i`, defining the integer `0`, exists in the **across the script**. This means it can be used **anywhere in the script**, inside and outside any block. **A variable without a keyword before the declaration of its name is global by default**.
 
