@@ -37,7 +37,7 @@ In Lua, you can define **local** and **global** variables:
 (Quick aside: the following is an example of a **code block**. Instructions belonging to the block are typically **inset with a tab** for ease of readability. A key detail to remember: in Lua, **blocks are always closed with the keyword** `end` **at the bottom!**)
 ```
 i = 0
-while i < 10 do
+while (i < 10) do
   local name = "TombEngine"
   print(name)
   i = i + 1
