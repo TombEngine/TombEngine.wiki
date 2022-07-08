@@ -1,46 +1,51 @@
 # Lua basics
 _By Kubsy_
 
-Hi and welcome to the basics of Lua! This page will launch straight to the point teaching you about basic programming theory to get you started making Lua scripts for TombEngine.
+Hi, and welcome to the basics of Lua! This page will launch straight to the point teaching you basic programming theory to get you started making Lua scripts for TombEngine.
 
-This page will teach you:
-- [Variables and Data Types](#1)
-- [Mathematical Operations](#2)
-- [Decision-Making](#3)
-- [Relational and Logical Operators](#4)
-- [Loops](#5)
-- [Tables (Arrays)](#6)
-- [Maths Library](#7)
-- [Creating Functions for Volume Triggers](#8)
-- [Creating Functions Inside the Script](#9)
-- [Programming Readability](#10)
+Contents:
+- [1) Variables and Data Types](#1)
+- [2) Mathematical Operations](#2)
+- [3) Decision-Making](#3)
+- [4) Relational and Logical Operators](#4)
+- [5) Loops](#5)
+- [6) Tables (Arrays)](#6)
+- [7) Lua's Mathematics Library](#7)
+- [8) Creating Functions for Volume Triggers](#8)
+- [9) Creating Functions Inside the Script](#9)
+- [10) Programming Readability](#10)
 - [Conclusion](#11)
 - [Credits](#12)
 
-If you would like to learn more complex and in-depth stuff about Lua, check out the official documentation:
+If you feel familiar with the material and would like to learn more complex and in-depth stuff about Lua, check out the official documentation:
 https://www.lua.org/pil/contents.html
 
-If you feel ready to create some interesting setups then check out the scripting tutorial:
+If you feel ready to create interesting setups for your TombEngine level, check out the scripting tutorial:
 https://github.com/MontyTRC89/TombEngine/wiki/Lua-Script-Tutorials
 
 Let's start! :)
 
 <a name="1"></a>
-# Variables and Data Types
-Variables are essential in programming, they act like containers which store some data that you have specified, variables can also be reused for different scenarios.
+# 1) Variables and Data Types
+## Variables
+Variables are an essential feature of every scripting language. They serve as containers that store specified information, be it text, numbers, or userdata, and allow you to manipulate their contents in many scenarios.
 
-In Lua, you can define a `Local` and a `global` variable. Local variables will exist only in that block where you defined them and initialised for example:
+In Lua, you can define **local** and **global** variables:
+- **Local*** variables exist **only within** the code block in which they are defined.
+- **Global** variables exist **script-wide** and can be accessed from anywhere.
+
+(Quick aside: the following is an example of a **code block**. Instructions belonging to the block are typically **inset with a tab** for ease of readability. A key detail to remember: in Lua, **blocks are always closed with the keyword `end` at the bottom!**)
 ```
 i = 0
 while i < 10 do
-  local name = "Tombengine"
+  local name = "TombEngine"
   print(name)
   i = i + 1
 end
 ```
-In the above example the variable `name` exists only in the while loop (while loops will be explained later) hence, you cannot use it anywhere else but only inside the while loop, **local variables must have a `local` keyword before declaring the variable name**. 
+In the above example, the local variable `name`, defining the string of text `"TombEngine"`, exists **only within the block** of this `while` loop (loops will be explained later). This means it cannot be used anywhere **except** inside of it. **Every local variable must have the `local` keyword before the declaration of its name.**
 
-The `i` variable on the other hand is a global variable which can be used anywhere in the script, it can be declared by variable name and initialise with a data that you want to store, so in the above example, **`i` will have a value of 10**. 
+Meanwhile, the global variable `i`, defining the integer `0`, exists in the **across the script**. This means it can be used **anywhere in the script**, inside and outside any block. **A variable without a keyword before the declaration of its name is global by default**.
 
 ## Data Types
 In Lua, there are 7 types of data that you may need to use during scripting:
@@ -89,7 +94,7 @@ hence in TombEngine, you will have functions and methods which are: `GetMoveable
 - Functions are blocks of code which can be reused as many times as you like in the script and in as many volume triggers as you like. More information on functions in the "Creating function for Volume triggers" and "Creating functions inside the script" sections.
 
 <a name="2"></a>
-# Mathematical Operations and Maths library
+# 2) Mathematical Operations
 In programming, you can do arithmetic operators to Integers and decimal-point numbers in order to do some calculations. In Lua, there are 7 types of Arithmetic.
 Before explaining these Operators, let's define some variables:
 ```
@@ -186,7 +191,7 @@ now we can use these 2 variables to perform arithmetic:
 All of these operators come in handy if you want to perform some sort of calculations in-game for example you can perform a tricky calculation to move a static or rotate it or even to check distances precisely and etc.
 
 <a name="3"></a>
-# Decision-making 
+# 3) Decision-Making 
 
 In programming, Decision-making implies making choices and evaluating if one condition is true or false, if either one of them is true then it will take that route however if it is false then it will take an alternative route.
 
@@ -238,7 +243,7 @@ in Lua there are 3 decision-making statements:
       ```
 
 <a name="4"></a>
-# Relational and Logical operators
+# 4) Relational and Logical Operators
 
 Relational and Logical operators are the types of operators which checks for comparison for both variables given the operator. They are commonly used within loops and if statements so let's go have a look at them:
 
@@ -348,7 +353,7 @@ Again, in Lua (and in any other programming language) you have 3 types of logica
    ```
 
 <a name="5"></a>
-# Loops
+# 5) Loops
 
 Loops are another important programming concept used by all programming languages. Loops execute statements over and over until a certain condition has been reached or it has been set to true. Loops are useful to repeat the same stuff over again for example loop the script until Lara has picked up the artefact or killed an enemy.
 
@@ -397,7 +402,7 @@ In Lua there are 4 types of loops which may be used:
 - Where the condition is the condition you specify for the while loop to test if it is true or not.
 - Example: 
   ```
-  local name = "Hi I'm Lara Croft!"
+  local name = "Hi, I'm Lara Croft!"
   local i = 10
 
   while(i ~= 20) do
@@ -406,16 +411,16 @@ In Lua there are 4 types of loops which may be used:
   end
   
   output:
-  - Hi I'm Lara Croft!
-  - Hi I'm Lara Croft!
-  - Hi I'm Lara Croft!
-  - Hi I'm Lara Croft!
-  - Hi I'm Lara Croft!
-  - Hi I'm Lara Croft!
-  - Hi I'm Lara Croft!
-  - Hi I'm Lara Croft!
-  - Hi I'm Lara Croft!
-  - Hi I'm Lara Croft!
+  - Hi, I'm Lara Croft!
+  - Hi, I'm Lara Croft!
+  - Hi, I'm Lara Croft!
+  - Hi, I'm Lara Croft!
+  - Hi, I'm Lara Croft!
+  - Hi, I'm Lara Croft!
+  - Hi, I'm Lara Croft!
+  - Hi, I'm Lara Croft!
+  - Hi, I'm Lara Croft!
+  - Hi, I'm Lara Croft!
   ```
 
 - With a while loop, you can do an infinite loop but be careful as doing an infinite loop not correctly may perform some unintended behaviour (for example infinitely spawn enemies) and the engine may not handle this and the game will crash.
@@ -501,7 +506,7 @@ In Lua there are 4 types of loops which may be used:
     ```
 
 <a name="6"></a>
-# Tables (arrays)
+# 6) Tables (Arrays)
 
 - In Programming, **arrays** are a list of values which contain multiple values with the same data type. In Lua, they are called **tables**. An index in an array is the position where the value is in for example:
    ```
@@ -534,7 +539,7 @@ In Lua there are 4 types of loops which may be used:
           - `table.remove(names, 2)` - this removes the value "Zip" from `names`table
 
 <a name="7"></a>
-# Lua Mathematics Library
+# 7) Lua's Mathematics Library
 
 In Lua, you have a mathematics library which lets you do even more complex mathematics,  similar to Scientific or Engineering mathematics. There is a full list of mathematical methods are explained in here: https://www.tutorialspoint.com/lua/lua_math_library.htm
 
@@ -572,13 +577,13 @@ Here's a list of some useful math methods you might use:
 - Again, there are many functions in the maths library such as: `math.log(x)` - natural logarithm of x `math.asin(x)` - arc sine of x or `math.atan (x)` the arc tangent of x however these are very difficult to explain and I will leave it to you to do some research about them.
 
 <a name="8"></a>
-# Creating functions for volume triggers
+# 8) Creating Functions for Volume Triggers
 
 - In the earlier section (Variables and data types) we learned that functions are blocks of code that can be used as often as you like and in many volume triggers. 
 
 - This section will show you have to create functions for volume triggers.
 
-## Creating functions
+## Creating Functions
 
 - In order to make functions, we need to make use of a method called `LevelFuncs` which will allow you to put the function in the volume trigger so make sure to have it or it will not appear! We can then call our function then make it equal to a `function()` and then you can make statements to execute when the function is called:
      - ```
@@ -588,7 +593,7 @@ Here's a list of some useful math methods you might use:
        ``` 
     - Congrats, you now have an enemyspawner function and now you can insert it to your volume trigger
 
-## Volume triggers and how to use them 
+## Volume Triggers and How to Use Them 
 
 - Volume triggers are a new special trigger in TEN which allow you to put Lua functions inside, you have 2 kinds of triggers: **Sphere** and **Cube**
 Both can be resized and moved freely and they are not tied to the floor, this is great!
@@ -618,7 +623,7 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 
 - So as you can see with volume triggers, you can do a lot of new and exciting stuff! I will be looking forward to what you create with these :)
 
-## Special TombEngine fields
+## Special TombEngine Fields
 
 - While scripting you will have 5 fields available at your disposal:
      - OnStart() - Calls the function when **the game starts**
@@ -627,17 +632,17 @@ Both can be resized and moved freely and they are not tied to the floor, this is
      - OnExit() - Calls the function when **the player leaves the game** (includes: finishing a level, exiting to title menu and loading a save in different level)
      - OnControlPhase(delta) - a special field which will call the function per game frame (you can also pass in a delta time as argument, more on that in the next section)
 
-### What is Delta Time and how to use it?
+### What Is Delta Time and How Do I Use It?
 
 - Imagine you have a 10x10 room and there's a static on the other end of the room and Lara on the another. You decide to create a function which will move the static across the room with a velocity of 2 clicks to the right in OnControlPhase() **per frame**. Everything goes right and it's all good however what if you have a potato pc and your game decides to lag? Well here's the problem the static will teleport instead of moving at a constant velocity whereas on another pc - powerful with constant 30 fps, will act normally. This is the problem and you have to solve it. The way to solve it is by using delta time (dt) for your OnControlPhase()
     - Delta time is the time difference between the last frame and the current time (i.e time difference to render the frame)
 
 <a name="9"></a>
-# Creating functions inside the script
+# 9) Creating Functions Inside the Script
 
 - You can also create functions (also called as subprograms) while scripting, remember a function is a block of code which can be executed as many times as you like.
 
-- the syntax for creating functions is:
+- the syntax for creating functions is as follows:
     ```optional function scope function function name( argument1, argument2, argument3........,argumentn)
     function_body
     return parameter_result (separated by comma)
@@ -676,7 +681,7 @@ Explanation:
 
 
 <a name="10"></a>
-# Programming readability
+# 10) Programming Readability
 
 - Programming can be a fun task sometimes, you write code and bam it works as expected. However, there's one thing you need to consider especially if you want to share the code with others, and that is readability. You do not want a really messy code in your script, that is neither good for you nor for others when you share because:
     - 1) Will make debugging difficult
@@ -684,9 +689,9 @@ Explanation:
 
 - Here are some good techniques to improve readability in your code:
 
-## Magic numbers
+## Magic Numbers
 
-- Say you put this command on your script:
+- Consider this script command:
 
     - `Color(245,134,100)`
 
@@ -765,12 +770,12 @@ Explanation:
 
 <a name="12"></a>
 # Credits
-- **_Kubsy - Lua Basics tutorial_**
+- **_Kubsy - Lua Basics Tutorial_**
 
 ## Proofreading and error checks
-- **_Stranger1992_**
 - **_JoeyQuint_**
 - **_RemRem_**
-- **_SquidShire(Hispidence)_**
 - **_Sezz_**
+- **_Stranger1992_**
+- **_SquidShire(Hispidence)_**
  
