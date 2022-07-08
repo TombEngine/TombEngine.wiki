@@ -13,7 +13,7 @@ Hi, and welcome to the basics of Lua! This page will launch straight to the poin
 - [7) Lua's Mathematics Library](#7)
 - [8) Creating Functions for Volume Triggers](#8)
 - [9) Creating Functions Inside the Script](#9)
-- [10) Programming Readability](#10)
+- [10) Script Readability](#10)
 - [Conclusion](#11)
 - [Credits](#12)
 
@@ -681,7 +681,7 @@ Explanation:
 
 
 <a name="10"></a>
-# 10) Programming Readability
+# 10) Script Readability
 
 - Programming can be a fun task sometimes, you write code and bam it works as expected. However, there's one thing you need to consider especially if you want to share the code with others, and that is readability. You do not want a really messy code in your script, that is neither good for you nor for others when you share because:
     - 1) Will make debugging difficult
