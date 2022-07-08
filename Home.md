@@ -1,13 +1,14 @@
 
 ![Logo](https://user-images.githubusercontent.com/84292688/168906727-ab5e5816-7ec9-4462-8464-c52d192e780e.png)
 
-# Welcome to the TombEngine wiki!
+# Welcome to the TombEngine Wiki!
 
-Feel free to look around.
+Feel free to take a look around.
 
 
 
 ### Credits
-- Stranger1992 (Sound and asset setup tutorials)
-- WolfCheese (Lua setups examples)
-- Kubsy (Lua basics tutorial)
+- **Kubsy** (Lua basics tutorial)
+- **_Sezz_** (heavy proofreading)
+- _**Stranger1992_** (sound and asset setup tutorials)
+- **_WolfCheese_** (Lua setups examples)
