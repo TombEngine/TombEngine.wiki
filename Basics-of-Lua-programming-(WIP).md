@@ -3,7 +3,7 @@ _By Kubsy_
 
 Hi, and welcome to the basics of Lua! This page will launch straight to the point teaching you basic programming theory to get you started making Lua scripts for TombEngine.
 
-Contents:
+## Contents:
 - [1) Variables and Data Types](#1)
 - [2) Mathematical Operations](#2)
 - [3) Decision-Making](#3)
@@ -766,16 +766,16 @@ Explanation:
 
 <a name="11"></a>
 # Conclusion
-- Congrats! You now have reached the end of this tutorial, I hope this tutorial has helped you understand Lua and gain more confidence about scripting in it which TombEngine uses. I am looking forward to your puzzles and interesting effects made by you with Lua :)
+- Congratulations! You have reached the end of this tutorial. I hope it has helped you understand Lua and gain more confidence about scripting for TombEngine. We look forward to seeing the creative puzzles, contraptions, and effects you make. :)
 
 <a name="12"></a>
 # Credits
 - **_Kubsy - Lua Basics Tutorial_**
 
-## Proofreading and error checks
+## Proofreading and Error Checks
 - **_JoeyQuint_**
 - **_RemRem_**
 - **_Sezz_**
 - **_Stranger1992_**
-- **_SquidShire(Hispidence)_**
+- **_SquidShire (Hispidence)_**
  
