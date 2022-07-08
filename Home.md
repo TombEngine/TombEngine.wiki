@@ -10,5 +10,5 @@ Feel free to take a look around.
 ### Credits
 - **Kubsy** (Lua basics tutorial)
 - **_Sezz_** (heavy proofreading)
-- _**Stranger1992_** (sound and asset setup tutorials)
+- **_Stranger1992_** (sound and asset setup tutorials)
 - **_WolfCheese_** (Lua setups examples)
