@@ -545,8 +545,8 @@ In Lua, you have a mathematics library which lets you do even more complex mathe
 
 note: 
 - 1 radian = 57,3 degrees approx, 2π radians = 360 degrees, π radians = 180 degrees and so on...
-- general formula: **to convert radians to degrees: degrees x (π/180)
-and from degrees to radians: Radians × (180/π)** 
+- general formula: **to convert radians to degrees: Radians x (180/π)
+and from degrees to radians: Degrees × (π/180)** 
 - radians should be rounded to 3 significant figures
    - 0.364621 radians = 0.365 radians
 
