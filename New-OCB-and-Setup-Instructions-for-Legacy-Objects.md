@@ -6,8 +6,8 @@
 *  Start off as a mummy when triggered = 2,
 *  Start posed = 4,
 *  No Wings = 8,
-*  Disable Left Shoot = 16,
-*  Disable Right Shoot = 32
+*  Disable Bomb Attack = 16,
+*  Disable Shard Attack = 32
 
 
 # Tomb Raider II
