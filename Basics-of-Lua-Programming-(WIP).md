@@ -9,15 +9,15 @@ Hi, and welcome to the basics of Lua! This page will launch straight to the poin
 - [3) Decision-Making](#3)
 - [4) Relational and Logical Operators](#4)
 - [5) Loops](#5)
-- [6) Tables (Arrays)](#6)
-- [7) Lua's Mathematics Library](#7)
+- [6) Tables/Arrays](#6)
+- [7) Lua's Math Library](#7)
 - [8) Creating Functions for Volume Triggers](#8)
 - [9) Creating Functions Inside the Script](#9)
 - [10) Script Readability](#10)
 - [Conclusion](#11)
 - [Credits](#12)
 
-If you feel familiar with the material and would like to learn more complex and in-depth stuff about Lua, check out the official documentation:
+If you feel familiar enough with the material and would like to learn more complex and in-depth stuff about Lua, check out the official documentation:
 https://www.lua.org/pil/contents.html
 
 If you feel ready to create interesting setups for your TombEngine level, check out the scripting tutorial:
@@ -34,7 +34,7 @@ In Lua, you can define **local** and **global** variables:
 - **Local** variables exist **only within** the code block in which they are defined.
 - **Global** variables exist **script-wide** and can be accessed from anywhere.
 
-(Quick aside: the following is an example of a **code block**. Instructions belonging to the block are typically **inset with a tab** for ease of readability. A key detail to remember: in Lua, **blocks are always closed with the keyword** `end` **at the bottom!**)
+(Quick aside: the following is an example of a **code block**. Instructions belonging to the block are typically **inset with a tab** for ease of readability. A key detail to remember: in Lua, blocks are **always closed with the keyword** `end` **at the bottom!**)
 ```
 i = 0
 while (i < 10) do
@@ -43,45 +43,45 @@ while (i < 10) do
   i = i + 1
 end
 ```
-In the above example, the local variable `name`, defining the string of text `"TombEngine"`, exists **only within the block** of this `while` loop (loops will be explained later). This means it cannot be used anywhere **except** inside of it. **Every local variable must have the** `local` **keyword before the declaration of its name.**
+In the above example, the local variable `name`, defining the string of text `"TombEngine"`, exists **only within the block** of this `while` loop (explained in section 5). This means it cannot be used anywhere **except** inside of it. **Every local variable must have the** `local` **keyword before the declaration of its name.**
 
-Meanwhile, the global variable `i`, defining the integer `0`, exists in the **across the script**. This means it can be used **anywhere in the script**, inside and outside any block. **A variable without a keyword before the declaration of its name is global by default**.
+Meanwhile, the global variable `i`, defining the integer `0`, exists **across the script**. This means it can be used **anywhere within it**, inside and outside any block. **A variable without a keyword before the declaration of its name is global by default**.
 
 ## Data Types
-In Lua, there are 7 types of data that you may need to use during scripting:
+In Lua, there are **seven** types of data you may use in your scripts:
 ### 1. Strings
-- Strings are: characters, words, phrases or sentences which you can store, this is particularly useful if you want to have a dialogue and you want to store text dialogue in a variable.
-- to declare a string you can either put double quotes **""** or single quotes **''**
-  - `local LaraCurious = "Huh, what is this?"`
-  - `local WernerAngry = 'Lara, what are you doing!!'`
+- Strings are collections of characters storing **text**, and are particularly useful if you want to store **words, phrases, or sentences** for dialogue in a variable.
+- To declare and define a string, initialize the variable with whatever characters you wish, encased within **double-quotes** (**""**) or **single-quotes** (**''**):
+  - `local laraCuriousString = "Huh, what is this?"`
+  - `local lernerAngryString = 'Lara, what are you doing?!'`
 ### 2. Integers
-- Integers are **whole numbers** which can be negative or non-negative (positive) again, useful for certain scenarios such as storing: health or timer, but also very useful to remove magic numbers (more on them later) 
-- To declare an integer, just declare a variable and initialise with a number:
-  - `local health = 100`
+- Integers are **whole numbers** which can be **positive or negative**. They are useful for storing things such as health values and timers, and are ideal for dealing with dreaded **magic numbers** (more on them later).
+- To declare and define an integer, simply initialize the variable with a **whole number**:
+  - `local entityHealth = 100`
   - `local negativeNumber = -6`
-### 3. Floating-point number (decimals)
-- Floating-point numbers are **decimal point numbers**, which also can be positive and negative. Same as integers, they can be used for many scenarios. 
-- To declare a floating-point number, do the same as declaring and initialising with a integer:
-  - `local Rotationx = 23.9`
-  - `local negativeRotationy = -55.5`
+### 3. Floating-Point Number (Decimals)
+- Floating-point numbers are **decimal point numbers**, which, just like integers, can be positive or negative. They are useful for storing things that require more **precision** than what an integer provides. 
+- To declare a and define floating-point number, initialise the numeric variable with a **decimal place**:
+  - `local orientationX = 23.9`
+  - `local negativeRotationY = -55.5`
 ### 4. Booleans
-- Boolean data type can have only 2 values: true or false. They are used to set a variable to be either true or false and use it in a particular scenario.
-    - example: 
+- Booleans can have only **two** possible values: **true** or **false**. Boolean variables are useful for checking **event conditions**.
+Example: 
 ```
 isLaraKilled = false
 if isLaraKilled == true
-   print("What have you done!!!???")
+   print("What have you done?!!")
 end
 ```
 ### 5. Tables
-- Tables are an array or a hash tables (dictionaries), and an array is a list of values. Tables are quite complex and may not be needed but are still worth an explanation will be explained in [Tables (Arrays)](#6) section
+- Tables are best understood as a **collection**, which may be represented by an **array** (a **list of values**) or a **hash table** (a look-up **dictionary**). Tables are quite complex and may not be needed for simple setups, but are still worth explaining. They will be discussed further in the [Tables (Arrays)](#6) section.
 ### 6. Userdata
 - Userdata is a very essential data type and will be very common during TombEngine Lua scripting. Userdata are **anything that is not built-in lua type**
 hence in TombEngine, you will have functions and methods which are: `GetMoveableByName` or `Color.new` (explanation on these are in the Docs)
  - Userdata can be used like this:
    `local raptor = TEN.Objects.GetMoveableByName("raptor1")` or `Color.new(255, 255, 255)`
 
-   (pssst, you don't have to write `TEN.Objects.` if you write this in your Lua file: 
+   (Pssst, you don't have to write `TEN.Objects.` if you write this in your Lua file: 
     ```
     local Util = require("Util")
     Util.ShortenTENCalls()
