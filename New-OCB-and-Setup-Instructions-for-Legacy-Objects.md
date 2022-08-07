@@ -1,3 +1,7 @@
+Below you will find the existing and NEW Object Code Bits (OCB) for objects. Any specific levels where an entity exists once (ie: the famous Midas gold effect) have their original data file listed as ``` xxx . extention ``` .
+
+**Please note that these OCB values are for Tomb Engine ONLY.**
+
 # Tomb Raider I
 
 #### ID_WINGED_MUMMY
@@ -15,7 +19,7 @@
 
 # Tomb Raider IV: The Last Revelation.
 
-#### ID_HAMMER
+#### ID_HAMMER ```Hall.TR4```
 
 * 0 - Loops raising then falling until anti-triggered.
 * 2 - Hardcoded Obelisk set up.
@@ -23,7 +27,7 @@
 * 4 - Triggers at an interval of every 2 seconds.
 
 
-# Tomb Raider Chronicles
+# Tomb Raider Chronicles 
 
 #### ID_HITMAN
 
