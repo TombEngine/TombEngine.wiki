@@ -1,6 +1,6 @@
 # Tomb Raider I
 
-### ID_WINGED_MUMMY
+#### ID_WINGED_MUMMY
 
 *  1 - Start off flying when triggered.
 *  2 - Start off as a mummy when triggered.
@@ -15,7 +15,7 @@
 
 # Tomb Raider IV: The Last Revelation.
 
-### ID_HAMMER
+#### ID_HAMMER
 
 * 0 - Loops raising then falling until anti-triggered.
 * 2 - Hardcoded Obelisk set up.
