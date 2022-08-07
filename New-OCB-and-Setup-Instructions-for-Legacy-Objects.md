@@ -2,17 +2,26 @@
 
 ### ID_WINGED_MUMMY
 
-*  Start off flying when triggered= 1,
-*  Start off as a mummy when triggered = 2,
-*  Start posed = 4,
-*  No Wings = 8,
-*  Disable Bomb Attack = 16,
-*  Disable Shard Attack = 32
+*  1 - Start off flying when triggered.
+*  2 - Start off as a mummy when triggered.
+*  4 - Start posed.
+*  8 - No Wings.
+*  16 - Disable Bomb Attack.
+*  32 - Disable Shard Attack.
 
+# Tomb Raider II: Starring Lara Croft.
 
-# Tomb Raider II
+# Tomb Raider III: Adventures of Lara Croft.
 
-# Tomb Raider III
+# Tomb Raider IV: The Last Revelation.
+
+### ID_HAMMER
+
+* 0 - Loops raising then falling until anti-triggered.
+* 2 - Hardcoded Obelisk set up.
+* 3 - Same as OCB2 but antitriggers after. 
+* 4 - Triggers at an interval of every 2 seconds.
+
 
 # Tomb Raider Chronicles
 
