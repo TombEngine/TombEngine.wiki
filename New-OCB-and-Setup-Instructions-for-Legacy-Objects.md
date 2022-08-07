@@ -2,7 +2,7 @@ Below you will find the existing and NEW Object Code Bits (OCB) for objects. Any
 
 **Please note that these OCB values are for Tomb Engine ONLY.**
 
-# Tomb Raider I
+# Tomb Raider : Starring Lara Croft
 
 #### ID_WINGED_MUMMY
 
@@ -13,7 +13,7 @@ Below you will find the existing and NEW Object Code Bits (OCB) for objects. Any
 *  16 - Disable Bomb Attack.
 *  32 - Disable Shard Attack.
 
-# Tomb Raider II: Starring Lara Croft.
+# Tomb Raider II: The Dagger of Xian.
 
 # Tomb Raider III: Adventures of Lara Croft.
 
