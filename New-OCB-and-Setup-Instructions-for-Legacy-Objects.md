@@ -21,11 +21,10 @@ Below you will find the existing and NEW Object Code Bits (OCB) for objects. Any
 
 #### ID_HAMMER ```Hall.TR4```
 
-* 0 - Loops raising then falling until anti-triggered.
+* 0 - Does not animate but will cause Lara damage if collided.
 * 2 - Hardcoded Obelisk set up.
-* 3 - Same as OCB2 but antitriggers after. 
-* 4 - Triggers at an interval of every 2 seconds.
-
+* 3 - Triggers once, then raises up and remains there. 
+* 4 - Works like OCB 3 but will not stop. So once triggered will continuously raise, smackdown, raise up and then loop every two seconds.
 
 # Tomb Raider Chronicles 
 
