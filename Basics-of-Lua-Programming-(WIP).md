@@ -74,7 +74,7 @@ if isLaraKilled == true
 end
 ```
 ### 5. Tables
-- Tables are best understood as a **collection**, which may be represented by an **array** (a **list of values**) or a **hash table** (a look-up **dictionary**). Tables are quite complex and may not be needed for simple setups, but are still worth explaining. They will be discussed further in the [Tables (Arrays)](#6) section.
+- Tables are best understood as a **collection**, which may be represented by an **array** (a **list of values**) or a **hash table** (a look-up **dictionary**). They are quite complex and may not be needed for simple setups, but are still worth learning about. Tables will be discussed further in section 6 ([Tables (Arrays)](#6)).
 ### 6. Userdata
 - Userdata is a very essential data type and will be very common during TombEngine Lua scripting. Userdata are **anything that is not built-in lua type**
 hence in TombEngine, you will have functions and methods which are: `GetMoveableByName` or `Color.new` (explanation on these are in the Docs)
@@ -90,8 +90,13 @@ hence in TombEngine, you will have functions and methods which are: `GetMoveable
    `ShortenTENcalls()` function so you can save your fingers and don't have to type `TEN.Objects.` :)
    )
 ### 7. Functions
-- Functions are another data type which will be required if you want to use volume triggers within Tomb Editor. 
-- Functions are blocks of code which can be reused as many times as you like in the script and in as many volume triggers as you like. More information on functions in the "Creating function for Volume triggers" and "Creating functions inside the script" sections.
+- Functions are **not strictly data types**, but it may help to conceptualize them as such! They are required to set up volume triggers in Tomb Editor. 
+- Functions primarily serve to provide a clean, intuitive way to create **utilitarian blocks of code** which may be reused as many times as you like, avoiding the need for repetition.
+- Common uses for functions include:
+  - **Modifying objects** in the game or in your script; for example, incrementing an ammo counter.
+  - Making a **query**; for example, to check whether Lara's health is below half capacity.
+  - Returning a **value**; for example, to perform a very specific mathematical calculation.
+- Further discussion in sections 8 ([Creating Functions for Volume Triggers](#8)) and 9 ([Creating Functions Inside the Script](#9)).
 
 <a name="2"></a>
 # 2) Mathematical Operations
@@ -348,7 +353,7 @@ Again, in Lua (and in any other programming language) you have 3 types of logica
    if not isLaraDead then 
       print("Lara is still alive")
    else 
-      print("She ded!")
+      print("She dead!")
    end
    ```
 
