@@ -648,7 +648,8 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 - You can also create functions (also called as subprograms) while scripting, remember a function is a block of code which can be executed as many times as you like.
 
 - the syntax for creating functions is as follows:
-    ```optional function scope function function name( argument1, argument2, argument3........,argumentn)
+    ```
+    optional function scope function function name( argument1, argument2, argument3........,argumentn)
     function_body
     return parameter_result (separated by comma)
     end
