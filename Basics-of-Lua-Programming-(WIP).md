@@ -619,12 +619,31 @@ Both can be resized and moved freely and they are not tied to the floor, this is
 
 - If you double-click on them, you will have a little window shown:
 
-![image](https://user-images.githubusercontent.com/80340234/170842362-3379f06e-5cc5-4a80-989c-890adb633597.png)
+![image](https://user-images.githubusercontent.com/80340234/184329081-86594860-2ea4-4fcd-a2c8-ceaa8017230d.png)
 
-- As you can see, the volume triggers can be activated by anything, not just Lara, so you can have these triggers triggered by an enemy, a camera, moveable or by even a static! On the right-hand side is where you place your function accordingly. You have 3 states:
-    - OnEnter - this will trigger the volume once Lara or another object **enters the volume trigger**
-    - OnInside - Triggers the volume when Lara or other objects are **inside the volume trigger and it will trigger per game frame**
-    - OnLeave - Triggers the volume when Lara or another object **leaves the volume trigger**
+- The window shows how to trigger stuff from lua script. On the left hand side, you have event sets which you can rename, delete and copy, they are used to apply to different volume triggers if you want the same stuff to happen in different places (like alarm or killing Lara)
+    - the volume triggers can be activated by anything, not just Lara, so you can have these triggers triggered by an enemy, a camera, moveable or by 
+      even a static! On the right-hand side is where you place your function accordingly. You have 3 states:
+        - **OnEnter** - this will trigger the volume once Lara or another object **enters the volume trigger**
+        - **OnInside** - Triggers the volume when Lara or other objects are **inside the volume trigger and it will trigger per game frame**
+        - **OnLeave** - Triggers the volume when Lara or another object **leaves the volume trigger**
+    - You also have call counts and arguments:
+        - **Call counts** are how many times should the function be triggered, think of it as advanced "One-shot" but you can choose how many times you can 
+          activate
+        - **Arguments** are used to pass anything to the function as a parameter. Consider this example: 
+          ```
+          LevelFuncs.PrintTextVolume = function( triggerer, arg )
+              local text = "Function Text Volume Activated likes " .. arg
+              local string = DisplayString(text, 100, 100, Color.new(250,250,250))
+              ShowString(string, 5)
+          end
+          (credits to Adngel)
+          ```
+        - In this example, if you put in the argument "Lara" the code will print: "Function Text Volume Activated likes Lara" 
+        - note:
+          - **Triggerer**: Moveable that activates the volume
+          - **arg**: Arguments passed in from the volume window
+          - They don't have to be named exactly (example: Triggerer can be named as MoveableTrigger) but their **order must match**!!
 
 - So as you can see with volume triggers, you can do a lot of new and exciting stuff! I will be looking forward to what you create with these :)
 
