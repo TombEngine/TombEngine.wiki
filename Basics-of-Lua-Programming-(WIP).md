@@ -14,7 +14,7 @@ Hi, and welcome to the basics of Lua! This page will launch straight to the poin
 - [8) Creating Functions for Volume Triggers](#8)
 - [9) Creating Functions Inside the Script](#9)
 - [10) Script Readability](#10)
-- [11) Small example scripts(#11)
+- [11) Small example scripts](#11)
 - [Conclusion](#12)
 - [Credits](#13)
 
