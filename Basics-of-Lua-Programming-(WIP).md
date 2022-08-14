@@ -792,6 +792,55 @@ Explanation:
 <a name="11"></a>
 # 10) Small example scripts
 
+Now that you've learned a few stuff from the previous sections, we can put a few examples into practice.
+
+## Adding enemies to a table 
+
+- This example shows how we can add enemies to a table using a loop, this is useful if you want to enable multiple enemies from the script and modify their values simultaneously.
+
+```
+function TriggerBeetles()
+    LevelVars.Beetles = {}
+
+    for i = 1, 4 do 
+        LevelVars.Beetles[i] = GetMoveableByName("big_beetle_"..i)
+        LevelVars.Beetles[i]:SetHP(10)
+        LevelVars.Beetles[i]:Enable()
+    end
+end
+
+LevelFuncs.SpawnBeetles = function()
+    TriggerBeetles()
+end
+```
+
+Explanation:
+
+`LevelVars.Beetles` - A table to put enemies there to later do something with them.
+
+```
+for i = 1, 4 do 
+        LevelVars.Beetles[i] = GetMoveableByName("big_beetle_"..i)
+        LevelVars.Beetles[i]:SetHP(10)
+        LevelVars.Beetles[i]:Enable()
+    end
+```
+- Here, we have a for loop which goes from 1 to 4 (depends on how many enemies you placed) 
+- Then for each value of i (in this case a beetle) we are getting the moveable name set in Tomb Editor for each beetle
+    - the '..' is concatenation, it joins the strings together, so here we are connecting i value to "big_beetle_" which becomes "big_beetle_1" and so on.
+- then we set their HP to 10 and enabling them.
+
+```
+LevelFuncs.SpawnBeetles = function()
+    TriggerBeetles()
+end
+```
+This code simply calls the function when lara steps to a volume trigger.
+
+Note: 
+- You need 'LevelVars' to be able to save the table, if you don't do that you will get errors and bugs.
+
+(Section WIP)
 
 <a name="12"></a>
 # Conclusion
