@@ -826,9 +826,10 @@ for i = 1, 4 do
     end
 ```
 - Here, we have a for loop which goes from 1 to 4 (depends on how many enemies you placed) 
-- Then for each value of i (in this case a beetle) we are getting the moveable name set in Tomb Editor for each beetle
-    - the '..' is concatenation, it joins the strings together, so here we are connecting i value to "big_beetle_" which becomes "big_beetle_1" and so on.
-- then we set their HP to 10 and enabling them.
+- Then for each value of i (in this case a beetle):
+    -we are getting the moveable name set in Tomb Editor for each beetle
+         - the '..' is concatenation, it joins the strings together, so here we are connecting i value to "big_beetle_" which becomes "big_beetle_1" and so on.
+    - then we set their HP to 10 and enabling them.
 
 ```
 LevelFuncs.SpawnBeetles = function()
