@@ -14,8 +14,9 @@ Hi, and welcome to the basics of Lua! This page will launch straight to the poin
 - [8) Creating Functions for Volume Triggers](#8)
 - [9) Creating Functions Inside the Script](#9)
 - [10) Script Readability](#10)
-- [Conclusion](#11)
-- [Credits](#12)
+- [11) Small example scripts(#11)
+- [Conclusion](#12)
+- [Credits](#13)
 
 If you feel familiar enough with the material and would like to learn more complex and in-depth stuff about Lua, check out the official documentation:
 https://www.lua.org/pil/contents.html
@@ -786,14 +787,17 @@ Explanation:
      - `LevelFuncs.move_static = function()`
 - I don't use it, but you can use it for functions and variables.
 
-- Naming conventions aren't tied to each thing for example you don't have to strictly use PascalCase for functions just because someone has that as well. 
-
+- Naming conventions aren't tied to each thing for example you don't have to strictly use PascalCase for functions just because someone has that as well.
 
 <a name="11"></a>
+# 10) Small example scripts
+
+
+<a name="12"></a>
 # Conclusion
 - Congratulations! You have reached the end of this tutorial. I hope it has helped you understand Lua and gain more confidence about scripting for TombEngine. We look forward to seeing the creative puzzles, contraptions, and effects you make. :)
 
-<a name="12"></a>
+<a name="13"></a>
 # Credits
 - **_Kubsy - Lua Basics Tutorial_**
 
