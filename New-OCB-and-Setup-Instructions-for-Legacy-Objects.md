@@ -33,7 +33,7 @@ Below you will find the existing and NEW Object Code Bits (OCB) for objects. Any
 #### ID_MUMMY ```Settomb2.tr4```
 * {-100, -1} Mummy starts visible with crossed arms, it wakes up when it gets triggered.
 * 0 - Standard Mummy's behaviour
-* 1 - Mummy is forced to finish its start animation.
+* 1 - Mummy when triggered, it starts walking instead of with crossed arms.
 * 2 - Mummy starts visible and lying on the floor, it stands up when it gets triggered.
 
 # Tomb Raider Chronicles 
